@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#ffe8e9">
+  <meta name="description" content="모카와 바닷가 방에서 이야기를 나눠 보세요. 모카는 눈앞의 풍경을 보고, 움직이고, 일본어로 이야기해요.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://openrouter.ai blob: data:; style-src 'self'; img-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Moka · 모카의 방</title>
+  <link rel="icon" href="./moka.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./main.css?v=MOKA_VERSION">
+  <script defer src="./main.js?v=MOKA_VERSION"></script>
+</head>
+<body>
+  <main id="room">
+    <canvas id="scene" tabindex="0" aria-label="모카의 방. 드래그나 방향키로 둘러보고, 스크롤로 확대하거나 축소할 수 있어요. 처음 시점은 Home 키예요."></canvas>
+    <section id="loading" role="status">
+      <img src="./moka.svg" alt="" width="80" height="76">
+      <p id="loadTitle">모카의 방을 여는 중</p>
+      <progress id="progress" max="100" aria-label="준비 중"></progress>
+      <button id="reload" class="primary" hidden>다시 열기</button>
+      <noscript>이 방을 열려면 자바스크립트를 켜 주세요.</noscript>
+    </section>
+    <header>
+      <h1 aria-label="모카"><img src="./moka.svg" alt=""><img src="./wordmark.svg" alt="Moka"></h1>
+      <nav class="glass tools" aria-label="화면과 대화">
+        <button data-icon="camera" id="camera" aria-label="카메라" aria-expanded="false" aria-controls="angles"></button>
+        <button data-icon="mute" id="volume" aria-label="일본어 음성 켜기" aria-pressed="false"></button>
+        <button data-icon="history" id="history" aria-label="대화 기록" aria-expanded="false" aria-controls="logbook"></button>
+        <button data-icon="settings" id="settings" aria-label="연결 설정" aria-haspopup="dialog"></button>
+      </nav>
+    </header>
+    <section id="angles" class="pop glass" hidden aria-label="카메라">
+      <button data-view="whole" data-icon="frame">전신</button>
+      <button data-view="upper" data-icon="person">상반신</button>
+      <button data-view="close" data-icon="smile">얼굴</button>
+      <button data-view="partner" data-icon="eye">내 시점</button>
+    </section>
+    <aside class="sheet glass" id="logbook" hidden aria-label="대화 기록">
+      <div class="row"><h2>우리의 대화</h2><button data-icon="x" data-close="logbook" aria-label="기록 닫기"></button></div>
+      <p id="empty">모카와 나눈 대화가 여기에 남아요.</p>
+      <div role="log" id="lines" tabindex="0"></div>
+      <small>이 창을 새로 열면 기록이 사라져요.</small>
+    </aside>
+    <div id="toast" role="status" hidden></div>
+    <div id="composer">
+      <div id="caption" aria-live="polite" hidden></div>
+      <section id="extras" class="pop glass" aria-label="더 보기" hidden>
+        <button id="attach" data-icon="photo">사진 첨부</button>
+        <button id="gestures" data-icon="hand">직접 움직이기</button>
+        <button id="free" data-icon="spark">모카가 하고 싶은 일</button>
+        <button id="setup" data-icon="link">대화 연결</button>
+      </section>
+      <div class="extrasRow">
+        <div id="photo" class="glass" hidden><img id="thumb" alt="첨부할 사진"><button data-icon="x" id="remove" aria-label="첨부 취소"></button></div>
+        <div class="glass" id="thinking" role="status" hidden><i></i><span></span></div>
+      </div>
+      <form id="chat" class="glass" autocomplete="off">
+        <button id="more" data-icon="plus" type="button" aria-expanded="false" aria-label="더 보기" aria-controls="extras"></button>
+        <input id="pick" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+        <textarea id="words" aria-label="모카에게 보내는 메시지" rows="1" enterkeyhint="send" maxlength="800" placeholder="모카에게 말 걸기…" disabled></textarea>
+        <button id="send" data-icon="send" type="submit" aria-label="보내기" disabled></button>
+        <button id="stop" data-icon="stop" type="button" aria-label="멈추기" hidden></button>
+      </form>
+    </div>
+    <dialog id="moves" aria-labelledby="moveHeading">
+      <div class="row"><h2 id="moveHeading">직접 움직이기</h2><button data-icon="x" data-close="moves" aria-label="닫기"></button></div>
+      <select id="category" aria-label="동작 종류"></select>
+      <div id="choices" class="scroll" tabindex="0"></div>
+    </dialog>
+    <dialog id="connect" aria-labelledby="connectionTitle">
+      <div class="row"><h2 id="connectionTitle">모카와 대화하기</h2><button data-icon="x" data-close="connect" aria-label="닫기"></button></div>
+      <div class="scroll">
+        <div id="providers" class="switch" role="group" aria-label="연결 방법">
+          <button data-via="chatgpt">ChatGPT</button>
+          <button data-via="openrouter">OpenRouter</button>
+        </div>
+        <section id="chatgpt">
+          <p>이 컴퓨터에서 모카 연결기를 켜고 내 ChatGPT 계정으로 로그인해요. 구독의 사용 한도가 적용돼요.</p>
+          <button class="primary wide" id="login" data-icon="link">ChatGPT 연결</button>
+          <details id="guide">
+            <summary>연결기가 처음이라면</summary>
+            <p>Node.js 22.14 이상과 최신 Codex CLI가 필요해요. 아래 파일을 내 컴퓨터에 저장하고 해당 폴더에서 다음 명령을 실행해 주세요.</p>
+            <a download="moka-connect.mjs" href="./moka-connect.mjs?v=MOKA_VERSION">모카 연결기 받기</a>
+            <code id="command"></code>
+            <p>이후 위 연결 버튼을 누르고, 연결기에서 방 주소를 확인하고 승인해 주세요.</p>
+            <a href="https://github.com/toiru99/3D_PLAYGROUND#chatgpt" target="_blank" rel="noopener noreferrer">연결기 사용법 열기 ↗</a>
+          </details>
+        </section>
+        <section id="openrouter" hidden>
+          <p>이 탭에서 쓸 키를 승인해요. 고른 모델에 따라 요금이 부과돼요. 키의 만료 기간과 사용 한도는 승인할 때 정할 수 있어요.</p>
+          <button class="primary wide" id="authorize" data-icon="link">OpenRouter 연결</button>
+          <details id="useKey"><summary>직접 키 입력</summary>
+            <form id="keyForm" autocomplete="off">
+              <input id="secret" type="password" aria-label="OpenRouter 키" autocomplete="off" spellcheck="false" placeholder="sk-or-…" minlength="12" maxlength="256" required>
+              <button class="primary" type="submit">확인</button>
+            </form>
+          </details>
+        </section>
+        <section id="connected" hidden>
+          <label for="model">대화 모델</label>
+          <select id="model"></select>
+          <small id="cost" hidden></small>
+          <div id="fastOption">
+            <label class="check"><input type="checkbox" id="jev">Jev로 먼저 행동 판단</label>
+            <small>간단한 동작은 먼저 시작할 수 있어요. 판단 요청이 추가되어 비용이나 대기 시간이 늘 수도 있어요.</small>
+          </div>
+          <button id="finish" class="primary wide">대화로 돌아가기</button>
+          <button id="disconnect" class="muted wide">연결 해제</button>
+          <a id="keys" href="https://openrouter.ai/settings/keys" target="_blank" rel="noopener noreferrer">OpenRouter에서 키 관리 ↗</a>
+        </section>
+        <p id="connectState" role="status" hidden></p>
+        <div class="privacy">
+          <p>대화할 때 선택한 서비스에 대화 내용, 모카의 시야와 자세 이미지, 직접 첨부한 사진을 보내요. 기기 카메라는 사용하지 않아요.</p>
+          <p>모카가 결과를 확인하며 한 번의 대화에 여러 번 요청할 수 있어요. 멈춤 버튼으로 중단할 수 있어요.</p>
+        </div>
+        <button class="muted wide" id="offline">연결 없이 동작 체험하기</button>
+      </div>
+    </dialog>
+  </main>
+</body>
+</html>

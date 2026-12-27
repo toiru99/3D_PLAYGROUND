@@ -1,0 +1,7401 @@
+{
+  "drawing": {
+    "label": "그림 자세",
+    "kind": "pose",
+    "duration": 0.35,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {},
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 5
+  },
+  "side45": {
+    "label": "팔 조금 벌리기",
+    "kind": "pose",
+    "duration": 0.46,
+    "finalPose": "side45",
+    "changedCm": {
+      "leftPalm": [
+        25,
+        16,
+        2
+      ],
+      "leftElbow": [
+        13,
+        8,
+        1
+      ],
+      "leftIndex": [
+        31,
+        17,
+        3
+      ],
+      "rightPalm": [
+        -25,
+        16,
+        2
+      ],
+      "rightElbow": [
+        -13,
+        8,
+        1
+      ],
+      "rightIndex": [
+        -31,
+        17,
+        3
+      ],
+      "leftThumb": [
+        29,
+        17,
+        3
+      ],
+      "rightThumb": [
+        -28,
+        17,
+        3
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        97
+      ],
+      "rightPalm": [
+        81,
+        97
+      ],
+      "leftElbow": [
+        104,
+        112
+      ],
+      "rightElbow": [
+        104,
+        112
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      97,
+      97
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 6
+  },
+  "tpose": {
+    "label": "양팔 벌리기",
+    "kind": "pose",
+    "duration": 0.57,
+    "finalPose": "tpose",
+    "changedCm": {
+      "leftPalm": [
+        38,
+        53,
+        -1
+      ],
+      "leftElbow": [
+        20,
+        27,
+        0
+      ],
+      "leftShoulder": [
+        1,
+        4,
+        0
+      ],
+      "leftIndex": [
+        48,
+        60,
+        -1
+      ],
+      "rightPalm": [
+        -38,
+        53,
+        -1
+      ],
+      "rightElbow": [
+        -20,
+        27,
+        0
+      ],
+      "rightShoulder": [
+        -1,
+        4,
+        0
+      ],
+      "rightIndex": [
+        -48,
+        60,
+        -1
+      ],
+      "leftThumb": [
+        45,
+        56,
+        -1
+      ],
+      "rightThumb": [
+        -44,
+        56,
+        -1
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        134
+      ],
+      "rightPalm": [
+        81,
+        134
+      ],
+      "leftElbow": [
+        105,
+        131
+      ],
+      "rightElbow": [
+        105,
+        131
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      134,
+      134
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 6
+  },
+  "armsup": {
+    "label": "만세",
+    "kind": "pose",
+    "duration": 0.8,
+    "finalPose": "armsup",
+    "changedCm": {
+      "leftPalm": [
+        -10,
+        96,
+        17
+      ],
+      "leftElbow": [
+        -1,
+        49,
+        15
+      ],
+      "leftShoulder": [
+        1,
+        5,
+        5
+      ],
+      "leftIndex": [
+        -10,
+        114,
+        16
+      ],
+      "rightPalm": [
+        10,
+        96,
+        17
+      ],
+      "rightElbow": [
+        1,
+        49,
+        15
+      ],
+      "rightShoulder": [
+        -1,
+        5,
+        5
+      ],
+      "rightIndex": [
+        10,
+        114,
+        16
+      ],
+      "leftThumb": [
+        -12,
+        107,
+        12
+      ],
+      "rightThumb": [
+        13,
+        107,
+        12
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        177
+      ],
+      "rightPalm": [
+        81,
+        177
+      ],
+      "leftElbow": [
+        104,
+        153
+      ],
+      "rightElbow": [
+        105,
+        153
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      177,
+      177
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 15,
+      "rightKnee": 5,
+      "rightElbow": 15
+    },
+    "samples": 8
+  },
+  "front": {
+    "label": "앞으로 나란히",
+    "kind": "pose",
+    "duration": 0.65,
+    "finalPose": "front",
+    "changedCm": {
+      "leftPalm": [
+        -6,
+        53,
+        47
+      ],
+      "leftElbow": [
+        -2,
+        26,
+        26
+      ],
+      "leftShoulder": [
+        1,
+        3,
+        3
+      ],
+      "leftIndex": [
+        -5,
+        64,
+        54
+      ],
+      "rightPalm": [
+        6,
+        53,
+        47
+      ],
+      "rightElbow": [
+        2,
+        26,
+        26
+      ],
+      "rightShoulder": [
+        -1,
+        3,
+        3
+      ],
+      "rightIndex": [
+        5,
+        64,
+        54
+      ],
+      "leftThumb": [
+        -7,
+        63,
+        48
+      ],
+      "rightThumb": [
+        8,
+        63,
+        48
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        134
+      ],
+      "rightPalm": [
+        81,
+        134
+      ],
+      "leftElbow": [
+        104,
+        130
+      ],
+      "rightElbow": [
+        104,
+        130
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      134,
+      134
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 7
+  },
+  "cross": {
+    "label": "팔 가슴 앞에 모으기",
+    "kind": "pose",
+    "duration": 0.75,
+    "finalPose": "cross",
+    "changedCm": {
+      "leftPalm": [
+        -38,
+        41,
+        14
+      ],
+      "leftElbow": [
+        -8,
+        13,
+        21
+      ],
+      "leftIndex": [
+        -40,
+        52,
+        4
+      ],
+      "rightPalm": [
+        36,
+        28,
+        18
+      ],
+      "rightElbow": [
+        6,
+        8,
+        18
+      ],
+      "rightIndex": [
+        37,
+        45,
+        15
+      ],
+      "leftThumb": [
+        -38,
+        52,
+        5
+      ],
+      "rightThumb": [
+        39,
+        39,
+        17
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        122
+      ],
+      "rightPalm": [
+        81,
+        109
+      ],
+      "leftElbow": [
+        104,
+        117
+      ],
+      "rightElbow": [
+        104,
+        112
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      122,
+      109
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 86,
+      "rightKnee": 5,
+      "rightElbow": 67
+    },
+    "samples": 8
+  },
+  "hiphand": {
+    "label": "허리에 손",
+    "kind": "pose",
+    "duration": 0.62,
+    "finalPose": "hiphand",
+    "changedCm": {
+      "leftPalm": [
+        -9,
+        12,
+        6
+      ],
+      "leftElbow": [
+        12,
+        7,
+        1
+      ],
+      "leftIndex": [
+        -15,
+        18,
+        8
+      ],
+      "rightPalm": [
+        9,
+        12,
+        6
+      ],
+      "rightElbow": [
+        -12,
+        7,
+        1
+      ],
+      "rightIndex": [
+        14,
+        18,
+        8
+      ],
+      "leftThumb": [
+        -13,
+        20,
+        5
+      ],
+      "rightThumb": [
+        14,
+        20,
+        5
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        93
+      ],
+      "rightPalm": [
+        81,
+        93
+      ],
+      "leftElbow": [
+        104,
+        111
+      ],
+      "rightElbow": [
+        104,
+        111
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      93,
+      93
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 79,
+      "rightKnee": 5,
+      "rightElbow": 79
+    },
+    "samples": 7
+  },
+  "elbow45": {
+    "label": "팔꿈치 조금 굽히기",
+    "kind": "pose",
+    "duration": 0.51,
+    "finalPose": "elbow45",
+    "changedCm": {
+      "leftPalm": [
+        -6,
+        8,
+        15
+      ],
+      "leftIndex": [
+        -8,
+        12,
+        21
+      ],
+      "rightPalm": [
+        6,
+        8,
+        15
+      ],
+      "rightIndex": [
+        8,
+        12,
+        21
+      ],
+      "leftThumb": [
+        -7,
+        13,
+        18
+      ],
+      "rightThumb": [
+        8,
+        13,
+        18
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        89
+      ],
+      "rightPalm": [
+        81,
+        89
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      89,
+      89
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 52,
+      "rightKnee": 5,
+      "rightElbow": 52
+    },
+    "samples": 6
+  },
+  "elbow90": {
+    "label": "팔꿈치 직각",
+    "kind": "pose",
+    "duration": 0.66,
+    "finalPose": "elbow90",
+    "changedCm": {
+      "leftPalm": [
+        -9,
+        26,
+        21
+      ],
+      "leftIndex": [
+        -11,
+        37,
+        26
+      ],
+      "rightPalm": [
+        9,
+        26,
+        21
+      ],
+      "rightIndex": [
+        11,
+        37,
+        26
+      ],
+      "leftThumb": [
+        -10,
+        36,
+        21
+      ],
+      "rightThumb": [
+        11,
+        36,
+        21
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        107
+      ],
+      "rightPalm": [
+        81,
+        107
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      107,
+      107
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 97,
+      "rightKnee": 5,
+      "rightElbow": 97
+    },
+    "samples": 7
+  },
+  "elbow135": {
+    "label": "팔꿈치 끝까지 굽히기",
+    "kind": "pose",
+    "duration": 0.82,
+    "finalPose": "elbow135",
+    "changedCm": {
+      "leftPalm": [
+        -8,
+        42,
+        13
+      ],
+      "leftElbow": [
+        3,
+        1,
+        0
+      ],
+      "leftIndex": [
+        -11,
+        58,
+        15
+      ],
+      "rightPalm": [
+        8,
+        42,
+        13
+      ],
+      "rightElbow": [
+        -3,
+        1,
+        0
+      ],
+      "rightIndex": [
+        11,
+        58,
+        15
+      ],
+      "leftThumb": [
+        -9,
+        54,
+        9
+      ],
+      "rightThumb": [
+        10,
+        54,
+        9
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        123
+      ],
+      "rightPalm": [
+        81,
+        123
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      123,
+      123
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 139,
+      "rightKnee": 5,
+      "rightElbow": 139
+    },
+    "samples": 9
+  },
+  "turnout": {
+    "label": "손바닥 앞으로",
+    "kind": "pose",
+    "duration": 0.63,
+    "finalPose": "turnout",
+    "changedCm": {
+      "leftIndex": [
+        5,
+        1,
+        2
+      ],
+      "rightIndex": [
+        -5,
+        2,
+        2
+      ],
+      "leftThumb": [
+        6,
+        2,
+        -1
+      ],
+      "rightThumb": [
+        -6,
+        2,
+        -1
+      ]
+    },
+    "rangeYcm": {},
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 7
+  },
+  "turnin": {
+    "label": "손바닥 뒤로",
+    "kind": "pose",
+    "duration": 0.63,
+    "finalPose": "turnin",
+    "changedCm": {
+      "leftIndex": [
+        3,
+        0,
+        -3
+      ],
+      "rightIndex": [
+        -3,
+        0,
+        -3
+      ],
+      "leftThumb": [
+        0,
+        -1,
+        -4
+      ],
+      "rightThumb": [
+        1,
+        -1,
+        -4
+      ]
+    },
+    "rangeYcm": {},
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 7
+  },
+  "wristin": {
+    "label": "손목 안으로 굽히기",
+    "kind": "pose",
+    "duration": 0.56,
+    "finalPose": "wristin",
+    "changedCm": {
+      "leftPalm": [
+        7,
+        4,
+        4
+      ],
+      "leftElbow": [
+        6,
+        2,
+        3
+      ],
+      "leftIndex": [
+        1,
+        8,
+        4
+      ],
+      "rightPalm": [
+        -7,
+        4,
+        4
+      ],
+      "rightElbow": [
+        -6,
+        2,
+        3
+      ],
+      "rightIndex": [
+        -1,
+        8,
+        4
+      ],
+      "leftThumb": [
+        4,
+        8,
+        4
+      ],
+      "rightThumb": [
+        -3,
+        8,
+        4
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        80,
+        85
+      ],
+      "rightPalm": [
+        81,
+        85
+      ],
+      "leftElbow": [
+        104,
+        106
+      ],
+      "rightElbow": [
+        104,
+        106
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      85,
+      85
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 6
+  },
+  "wristout": {
+    "label": "손목 밖으로 젖히기",
+    "kind": "pose",
+    "duration": 0.56,
+    "finalPose": "wristout",
+    "changedCm": {
+      "leftPalm": [
+        13,
+        9,
+        3
+      ],
+      "leftElbow": [
+        6,
+        2,
+        3
+      ],
+      "leftIndex": [
+        24,
+        14,
+        4
+      ],
+      "rightPalm": [
+        -13,
+        9,
+        3
+      ],
+      "rightElbow": [
+        -6,
+        2,
+        3
+      ],
+      "rightIndex": [
+        -24,
+        14,
+        4
+      ],
+      "leftThumb": [
+        21,
+        13,
+        4
+      ],
+      "rightThumb": [
+        -20,
+        13,
+        4
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        90
+      ],
+      "rightPalm": [
+        81,
+        90
+      ],
+      "leftElbow": [
+        104,
+        106
+      ],
+      "rightElbow": [
+        104,
+        106
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      90,
+      90
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 6
+  },
+  "wristside": {
+    "label": "손목 옆으로 꺾기",
+    "kind": "pose",
+    "duration": 0.45,
+    "finalPose": "wristside",
+    "changedCm": {
+      "leftPalm": [
+        11,
+        5,
+        6
+      ],
+      "leftElbow": [
+        6,
+        2,
+        3
+      ],
+      "leftIndex": [
+        14,
+        7,
+        10
+      ],
+      "rightPalm": [
+        -11,
+        5,
+        2
+      ],
+      "rightElbow": [
+        -6,
+        2,
+        3
+      ],
+      "rightIndex": [
+        -14,
+        5,
+        -1
+      ],
+      "leftThumb": [
+        12,
+        8,
+        8
+      ],
+      "rightThumb": [
+        -13,
+        4,
+        0
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        86
+      ],
+      "rightPalm": [
+        81,
+        86
+      ],
+      "leftElbow": [
+        104,
+        106
+      ],
+      "rightElbow": [
+        104,
+        106
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      86,
+      86
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 5
+  },
+  "fist": {
+    "label": "주먹",
+    "kind": "pose",
+    "duration": 0.84,
+    "finalPose": "fist",
+    "changedCm": {
+      "leftIndex": [
+        1,
+        7,
+        0
+      ],
+      "rightIndex": [
+        -1,
+        7,
+        0
+      ],
+      "leftThumb": [
+        -2,
+        1,
+        -4
+      ],
+      "rightThumb": [
+        3,
+        1,
+        -4
+      ]
+    },
+    "rangeYcm": {},
+    "ranges": {
+      "leftIndexCurlPct": [
+        3,
+        100
+      ],
+      "rightIndexCurlPct": [
+        3,
+        100
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 9
+  },
+  "flat": {
+    "label": "손 펴기",
+    "kind": "pose",
+    "duration": 0.51,
+    "finalPose": "flat",
+    "changedCm": {
+      "leftIndex": [
+        5,
+        0,
+        -1
+      ],
+      "rightIndex": [
+        -5,
+        0,
+        -1
+      ]
+    },
+    "rangeYcm": {},
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 6
+  },
+  "spread": {
+    "label": "손가락 벌리기",
+    "kind": "pose",
+    "duration": 0.49,
+    "finalPose": "spread",
+    "changedCm": {
+      "leftIndex": [
+        4,
+        0,
+        2
+      ],
+      "rightIndex": [
+        -4,
+        0,
+        2
+      ],
+      "leftThumb": [
+        3,
+        3,
+        4
+      ],
+      "rightThumb": [
+        -2,
+        3,
+        4
+      ]
+    },
+    "rangeYcm": {},
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 6
+  },
+  "point": {
+    "label": "가리키기",
+    "kind": "pose",
+    "duration": 0.84,
+    "finalPose": "point",
+    "changedCm": {
+      "leftIndex": [
+        4,
+        -1,
+        -1
+      ],
+      "rightIndex": [
+        -4,
+        -1,
+        0
+      ],
+      "leftThumb": [
+        -2,
+        2,
+        -5
+      ],
+      "rightThumb": [
+        3,
+        2,
+        -5
+      ]
+    },
+    "rangeYcm": {},
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 9
+  },
+  "cup": {
+    "label": "컵 들기",
+    "kind": "pose",
+    "duration": 0.66,
+    "finalPose": "cup",
+    "changedCm": {
+      "leftPalm": [
+        -17,
+        31,
+        24
+      ],
+      "leftElbow": [
+        2,
+        2,
+        7
+      ],
+      "leftIndex": [
+        -22,
+        42,
+        21
+      ],
+      "leftThumb": [
+        -18,
+        43,
+        21
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        112
+      ],
+      "leftElbow": [
+        104,
+        106
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        0,
+        10
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 10,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      112,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 95,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 7
+  },
+  "knee45": {
+    "label": "무릎 조금 굽히기",
+    "kind": "pose",
+    "duration": 0.6,
+    "finalPose": "knee45",
+    "changedCm": {
+      "leftFoot": [
+        1,
+        12,
+        -25
+      ]
+    },
+    "rangeYcm": {
+      "leftKnee": [
+        49,
+        49
+      ],
+      "leftFoot": [
+        14,
+        25
+      ]
+    },
+    "solePeakCm": [
+      8,
+      0
+    ],
+    "soleEndCm": [
+      8,
+      0
+    ],
+    "feetOnFloor": [
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 49,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 7
+  },
+  "knee90": {
+    "label": "무릎 직각",
+    "kind": "pose",
+    "duration": 0.76,
+    "finalPose": "knee90",
+    "changedCm": {
+      "leftFoot": [
+        2,
+        38,
+        -34
+      ]
+    },
+    "rangeYcm": {
+      "leftKnee": [
+        49,
+        49
+      ],
+      "leftFoot": [
+        14,
+        51
+      ]
+    },
+    "solePeakCm": [
+      39,
+      0
+    ],
+    "soleEndCm": [
+      39,
+      0
+    ],
+    "feetOnFloor": [
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 94,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 8
+  },
+  "knee135": {
+    "label": "무릎 많이 굽히기",
+    "kind": "pose",
+    "duration": 0.86,
+    "finalPose": "knee135",
+    "changedCm": {
+      "leftFoot": [
+        3,
+        62,
+        -22
+      ]
+    },
+    "rangeYcm": {
+      "leftKnee": [
+        49,
+        49
+      ],
+      "leftFoot": [
+        14,
+        75
+      ]
+    },
+    "solePeakCm": [
+      74,
+      0
+    ],
+    "soleEndCm": [
+      74,
+      0
+    ],
+    "feetOnFloor": [
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 139,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 9
+  },
+  "sit": {
+    "label": "앉기",
+    "kind": "pose",
+    "duration": 1.26,
+    "finalPose": "sit",
+    "changedCm": {
+      "head": [
+        0,
+        -37,
+        0
+      ],
+      "hips": [
+        0,
+        -37,
+        0
+      ],
+      "leftPalm": [
+        -16,
+        -20,
+        24
+      ],
+      "leftElbow": [
+        3,
+        -33,
+        9
+      ],
+      "leftKnee": [
+        2,
+        0,
+        37
+      ],
+      "leftFoot": [
+        5,
+        0,
+        36
+      ],
+      "leftShoulder": [
+        0,
+        -36,
+        0
+      ],
+      "leftIndex": [
+        -16,
+        -16,
+        30
+      ],
+      "rightPalm": [
+        16,
+        -20,
+        24
+      ],
+      "rightElbow": [
+        -3,
+        -33,
+        10
+      ],
+      "rightKnee": [
+        -2,
+        0,
+        37
+      ],
+      "rightFoot": [
+        -5,
+        0,
+        36
+      ],
+      "rightShoulder": [
+        0,
+        -36,
+        0
+      ],
+      "rightIndex": [
+        16,
+        -16,
+        30
+      ],
+      "leftThumb": [
+        -18,
+        -18,
+        23
+      ],
+      "rightThumb": [
+        19,
+        -18,
+        24
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        104,
+        141
+      ],
+      "hips": [
+        50,
+        87
+      ],
+      "leftPalm": [
+        61,
+        81
+      ],
+      "rightPalm": [
+        62,
+        81
+      ],
+      "leftElbow": [
+        71,
+        104
+      ],
+      "rightElbow": [
+        71,
+        104
+      ],
+      "leftKnee": [
+        46,
+        55
+      ],
+      "rightKnee": [
+        45,
+        53
+      ],
+      "leftFoot": [
+        13,
+        19
+      ],
+      "rightFoot": [
+        13,
+        19
+      ]
+    },
+    "solePeakCm": [
+      3,
+      3
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      61,
+      61
+    ],
+    "bendDeg": {
+      "leftKnee": 94,
+      "leftElbow": 65,
+      "rightKnee": 94,
+      "rightElbow": 64
+    },
+    "samples": 12
+  },
+  "squat": {
+    "label": "쪼그려 앉기",
+    "kind": "pose",
+    "duration": 0.94,
+    "finalPose": "squat",
+    "changedCm": {
+      "head": [
+        0,
+        -58,
+        16
+      ],
+      "hips": [
+        0,
+        -55,
+        0
+      ],
+      "leftPalm": [
+        -14,
+        -30,
+        42
+      ],
+      "leftElbow": [
+        9,
+        -43,
+        29
+      ],
+      "leftKnee": [
+        8,
+        -3,
+        32
+      ],
+      "leftFoot": [
+        9,
+        0,
+        20
+      ],
+      "leftShoulder": [
+        1,
+        -54,
+        13
+      ],
+      "leftIndex": [
+        -18,
+        -26,
+        40
+      ],
+      "rightPalm": [
+        14,
+        -30,
+        42
+      ],
+      "rightElbow": [
+        -9,
+        -43,
+        29
+      ],
+      "rightKnee": [
+        -8,
+        -3,
+        32
+      ],
+      "rightFoot": [
+        -9,
+        0,
+        20
+      ],
+      "rightShoulder": [
+        -1,
+        -54,
+        13
+      ],
+      "rightIndex": [
+        18,
+        -26,
+        40
+      ],
+      "leftThumb": [
+        -18,
+        -26,
+        39
+      ],
+      "rightThumb": [
+        19,
+        -26,
+        39
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        83,
+        141
+      ],
+      "hips": [
+        32,
+        87
+      ],
+      "leftPalm": [
+        50,
+        81
+      ],
+      "rightPalm": [
+        51,
+        81
+      ],
+      "leftElbow": [
+        60,
+        104
+      ],
+      "rightElbow": [
+        61,
+        104
+      ],
+      "leftKnee": [
+        46,
+        53
+      ],
+      "rightKnee": [
+        45,
+        49
+      ],
+      "leftFoot": [
+        13,
+        18
+      ],
+      "rightFoot": [
+        13,
+        17
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        0,
+        22
+      ]
+    },
+    "solePeakCm": [
+      3,
+      3
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 22,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      51,
+      51
+    ],
+    "bendDeg": {
+      "leftKnee": 138,
+      "leftElbow": 71,
+      "rightKnee": 138,
+      "rightElbow": 71
+    },
+    "samples": 10
+  },
+  "kneel": {
+    "label": "무릎 꿇기",
+    "kind": "pose",
+    "duration": 1.12,
+    "finalPose": "kneel",
+    "changedCm": {
+      "head": [
+        0,
+        -44,
+        15
+      ],
+      "hips": [
+        0,
+        -43,
+        14
+      ],
+      "leftPalm": [
+        0,
+        -44,
+        14
+      ],
+      "leftElbow": [
+        0,
+        -43,
+        15
+      ],
+      "leftKnee": [
+        2,
+        -44,
+        17
+      ],
+      "leftFoot": [
+        4,
+        -9,
+        -16
+      ],
+      "leftShoulder": [
+        0,
+        -43,
+        15
+      ],
+      "leftIndex": [
+        0,
+        -44,
+        15
+      ],
+      "rightPalm": [
+        0,
+        -44,
+        14
+      ],
+      "rightElbow": [
+        0,
+        -43,
+        15
+      ],
+      "rightKnee": [
+        -2,
+        -44,
+        17
+      ],
+      "rightFoot": [
+        -4,
+        -9,
+        -16
+      ],
+      "rightShoulder": [
+        0,
+        -43,
+        15
+      ],
+      "rightIndex": [
+        0,
+        -44,
+        15
+      ],
+      "leftThumb": [
+        0,
+        -43,
+        15
+      ],
+      "rightThumb": [
+        0,
+        -43,
+        15
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        96,
+        140
+      ],
+      "hips": [
+        43,
+        87
+      ],
+      "leftPalm": [
+        36,
+        80
+      ],
+      "rightPalm": [
+        36,
+        80
+      ],
+      "leftElbow": [
+        60,
+        104
+      ],
+      "rightElbow": [
+        60,
+        104
+      ],
+      "leftKnee": [
+        5,
+        49
+      ],
+      "rightKnee": [
+        5,
+        48
+      ],
+      "leftFoot": [
+        4,
+        20
+      ],
+      "rightFoot": [
+        4,
+        19
+      ]
+    },
+    "solePeakCm": [
+      4,
+      3
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      37,
+      37
+    ],
+    "bendDeg": {
+      "leftKnee": 93,
+      "leftElbow": 10,
+      "rightKnee": 93,
+      "rightElbow": 10
+    },
+    "samples": 11
+  },
+  "onheels": {
+    "label": "무릎 꿇고 앉기",
+    "kind": "pose",
+    "duration": 1.12,
+    "finalPose": "onheels",
+    "changedCm": {
+      "head": [
+        0,
+        -63,
+        -10
+      ],
+      "hips": [
+        0,
+        -62,
+        -15
+      ],
+      "leftPalm": [
+        -15,
+        -53,
+        2
+      ],
+      "leftElbow": [
+        4,
+        -61,
+        -9
+      ],
+      "leftKnee": [
+        1,
+        -43,
+        17
+      ],
+      "leftFoot": [
+        3,
+        -9,
+        -16
+      ],
+      "leftShoulder": [
+        0,
+        -62,
+        -12
+      ],
+      "leftIndex": [
+        -17,
+        -51,
+        6
+      ],
+      "rightPalm": [
+        16,
+        -53,
+        2
+      ],
+      "rightElbow": [
+        -4,
+        -61,
+        -9
+      ],
+      "rightKnee": [
+        -1,
+        -43,
+        17
+      ],
+      "rightFoot": [
+        -3,
+        -9,
+        -16
+      ],
+      "rightShoulder": [
+        0,
+        -62,
+        -12
+      ],
+      "rightIndex": [
+        18,
+        -51,
+        5
+      ],
+      "leftThumb": [
+        -19,
+        -51,
+        0
+      ],
+      "rightThumb": [
+        20,
+        -51,
+        -1
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        78,
+        141
+      ],
+      "hips": [
+        24,
+        87
+      ],
+      "leftPalm": [
+        29,
+        81
+      ],
+      "rightPalm": [
+        29,
+        81
+      ],
+      "leftElbow": [
+        43,
+        104
+      ],
+      "rightElbow": [
+        43,
+        104
+      ],
+      "leftKnee": [
+        6,
+        49
+      ],
+      "rightKnee": [
+        6,
+        49
+      ],
+      "leftFoot": [
+        4,
+        21
+      ],
+      "rightFoot": [
+        4,
+        19
+      ]
+    },
+    "solePeakCm": [
+      5,
+      3
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 2,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      28,
+      28
+    ],
+    "bendDeg": {
+      "leftKnee": 150,
+      "leftElbow": 63,
+      "rightKnee": 150,
+      "rightElbow": 64
+    },
+    "samples": 11
+  },
+  "crosslegs": {
+    "label": "양반다리",
+    "kind": "pose",
+    "duration": 1.12,
+    "finalPose": "crosslegs",
+    "changedCm": {
+      "head": [
+        0,
+        -72,
+        -3
+      ],
+      "hips": [
+        0,
+        -72,
+        0
+      ],
+      "leftPalm": [
+        -7,
+        -48,
+        20
+      ],
+      "leftElbow": [
+        4,
+        -70,
+        0
+      ],
+      "leftKnee": [
+        13,
+        -22,
+        33
+      ],
+      "leftFoot": [
+        -17,
+        -5,
+        37
+      ],
+      "leftShoulder": [
+        0,
+        -71,
+        -3
+      ],
+      "leftIndex": [
+        -2,
+        -40,
+        27
+      ],
+      "rightPalm": [
+        7,
+        -46,
+        19
+      ],
+      "rightElbow": [
+        -4,
+        -70,
+        0
+      ],
+      "rightKnee": [
+        -13,
+        -21,
+        32
+      ],
+      "rightFoot": [
+        15,
+        -4,
+        25
+      ],
+      "rightShoulder": [
+        0,
+        -71,
+        -3
+      ],
+      "rightIndex": [
+        2,
+        -39,
+        26
+      ],
+      "leftThumb": [
+        -8,
+        -46,
+        22
+      ],
+      "rightThumb": [
+        9,
+        -44,
+        21
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        69,
+        141
+      ],
+      "hips": [
+        15,
+        87
+      ],
+      "leftPalm": [
+        33,
+        81
+      ],
+      "rightPalm": [
+        36,
+        81
+      ],
+      "leftElbow": [
+        34,
+        104
+      ],
+      "rightElbow": [
+        34,
+        104
+      ],
+      "leftKnee": [
+        27,
+        55
+      ],
+      "rightKnee": [
+        28,
+        49
+      ],
+      "leftFoot": [
+        8,
+        20
+      ],
+      "rightFoot": [
+        9,
+        18
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        0,
+        10
+      ]
+    },
+    "solePeakCm": [
+      7,
+      3
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      33,
+      35
+    ],
+    "bendDeg": {
+      "leftKnee": 113,
+      "leftElbow": 86,
+      "rightKnee": 133,
+      "rightElbow": 94
+    },
+    "samples": 11
+  },
+  "legside": {
+    "label": "다리 옆으로 들기",
+    "kind": "pose",
+    "duration": 0.75,
+    "finalPose": "legside",
+    "changedCm": {
+      "head": [
+        -5,
+        -1,
+        0
+      ],
+      "hips": [
+        -5,
+        0,
+        0
+      ],
+      "leftPalm": [
+        22,
+        19,
+        4
+      ],
+      "leftElbow": [
+        9,
+        9,
+        2
+      ],
+      "leftKnee": [
+        21,
+        9,
+        0
+      ],
+      "leftFoot": [
+        47,
+        19,
+        0
+      ],
+      "leftShoulder": [
+        -5,
+        1,
+        0
+      ],
+      "leftIndex": [
+        29,
+        20,
+        6
+      ],
+      "rightPalm": [
+        -32,
+        19,
+        4
+      ],
+      "rightElbow": [
+        -19,
+        9,
+        2
+      ],
+      "rightShoulder": [
+        -5,
+        1,
+        0
+      ],
+      "rightIndex": [
+        -39,
+        20,
+        6
+      ],
+      "leftThumb": [
+        26,
+        20,
+        5
+      ],
+      "rightThumb": [
+        -36,
+        20,
+        5
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        140,
+        141
+      ],
+      "hips": [
+        87,
+        87
+      ],
+      "leftPalm": [
+        81,
+        100
+      ],
+      "rightPalm": [
+        81,
+        100
+      ],
+      "leftElbow": [
+        104,
+        113
+      ],
+      "rightElbow": [
+        104,
+        113
+      ],
+      "leftKnee": [
+        49,
+        58
+      ],
+      "leftFoot": [
+        14,
+        32
+      ]
+    },
+    "solePeakCm": [
+      20,
+      0
+    ],
+    "soleEndCm": [
+      20,
+      0
+    ],
+    "feetOnFloor": [
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      100,
+      100
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 8
+  },
+  "legfront": {
+    "label": "다리 앞으로 들기",
+    "kind": "pose",
+    "duration": 1.11,
+    "finalPose": "legfront",
+    "changedCm": {
+      "leftPalm": [
+        3,
+        0,
+        -1
+      ],
+      "leftKnee": [
+        0,
+        37,
+        36
+      ],
+      "leftFoot": [
+        0,
+        70,
+        74
+      ],
+      "leftIndex": [
+        4,
+        1,
+        0
+      ],
+      "leftThumb": [
+        5,
+        1,
+        0
+      ]
+    },
+    "rangeYcm": {
+      "leftKnee": [
+        49,
+        86
+      ],
+      "leftFoot": [
+        13,
+        83
+      ]
+    },
+    "solePeakCm": [
+      77,
+      0
+    ],
+    "soleEndCm": [
+      77,
+      0
+    ],
+    "feetOnFloor": [
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 11
+  },
+  "legback": {
+    "label": "다리 뒤로 들기",
+    "kind": "pose",
+    "duration": 0.69,
+    "finalPose": "legback",
+    "changedCm": {
+      "head": [
+        0,
+        0,
+        5
+      ],
+      "leftKnee": [
+        0,
+        5,
+        -19
+      ],
+      "leftFoot": [
+        0,
+        12,
+        -39
+      ],
+      "leftShoulder": [
+        0,
+        1,
+        3
+      ],
+      "rightShoulder": [
+        0,
+        1,
+        3
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        141,
+        141
+      ],
+      "leftKnee": [
+        49,
+        54
+      ],
+      "leftFoot": [
+        14,
+        25
+      ]
+    },
+    "solePeakCm": [
+      8,
+      0
+    ],
+    "soleEndCm": [
+      8,
+      0
+    ],
+    "feetOnFloor": [
+      "right"
+    ],
+    "headPitch": 6,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 7
+  },
+  "thighout": {
+    "label": "다리 밖으로 돌리기",
+    "kind": "pose",
+    "duration": 0.73,
+    "finalPose": "thighout",
+    "changedCm": {
+      "leftFoot": [
+        3,
+        0,
+        0
+      ],
+      "rightFoot": [
+        -3,
+        0,
+        0
+      ]
+    },
+    "rangeYcm": {
+      "leftKnee": [
+        48,
+        49
+      ],
+      "rightKnee": [
+        49,
+        49
+      ]
+    },
+    "solePeakCm": [
+      1,
+      1
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 8
+  },
+  "thighin": {
+    "label": "다리 안으로 돌리기",
+    "kind": "pose",
+    "duration": 0.67,
+    "finalPose": "thighin",
+    "changedCm": {
+      "leftKnee": [
+        4,
+        -1,
+        0
+      ],
+      "leftFoot": [
+        10,
+        0,
+        1
+      ],
+      "rightKnee": [
+        -4,
+        -1,
+        0
+      ],
+      "rightFoot": [
+        -10,
+        0,
+        1
+      ]
+    },
+    "rangeYcm": {
+      "leftKnee": [
+        48,
+        49
+      ],
+      "rightKnee": [
+        48,
+        49
+      ],
+      "leftFoot": [
+        13,
+        15
+      ],
+      "rightFoot": [
+        13,
+        15
+      ]
+    },
+    "solePeakCm": [
+      2,
+      2
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      80,
+      80
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 7
+  },
+  "footdown": {
+    "label": "발끝 뻗기",
+    "kind": "pose",
+    "duration": 0.7,
+    "finalPose": "footdown",
+    "changedCm": {
+      "head": [
+        0,
+        4,
+        14
+      ],
+      "hips": [
+        0,
+        4,
+        13
+      ],
+      "leftPalm": [
+        0,
+        4,
+        13
+      ],
+      "leftElbow": [
+        0,
+        4,
+        13
+      ],
+      "leftKnee": [
+        0,
+        4,
+        13
+      ],
+      "leftFoot": [
+        0,
+        4,
+        13
+      ],
+      "leftShoulder": [
+        0,
+        4,
+        13
+      ],
+      "leftIndex": [
+        0,
+        4,
+        13
+      ],
+      "rightPalm": [
+        0,
+        4,
+        13
+      ],
+      "rightElbow": [
+        0,
+        4,
+        13
+      ],
+      "rightKnee": [
+        0,
+        4,
+        13
+      ],
+      "rightFoot": [
+        0,
+        4,
+        13
+      ],
+      "rightShoulder": [
+        0,
+        4,
+        13
+      ],
+      "rightIndex": [
+        0,
+        4,
+        13
+      ],
+      "leftThumb": [
+        0,
+        4,
+        13
+      ],
+      "rightThumb": [
+        0,
+        4,
+        13
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        141,
+        145
+      ],
+      "hips": [
+        87,
+        91
+      ],
+      "leftPalm": [
+        81,
+        85
+      ],
+      "rightPalm": [
+        81,
+        85
+      ],
+      "leftElbow": [
+        104,
+        108
+      ],
+      "rightElbow": [
+        104,
+        108
+      ],
+      "leftKnee": [
+        49,
+        53
+      ],
+      "rightKnee": [
+        49,
+        53
+      ],
+      "leftFoot": [
+        13,
+        17
+      ],
+      "rightFoot": [
+        13,
+        17
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      85,
+      85
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 8
+  },
+  "footup": {
+    "label": "발끝 당기기",
+    "kind": "pose",
+    "duration": 0.43,
+    "finalPose": "footup",
+    "changedCm": {
+      "head": [
+        0,
+        1,
+        -5
+      ],
+      "hips": [
+        0,
+        1,
+        -6
+      ],
+      "leftPalm": [
+        0,
+        1,
+        -6
+      ],
+      "leftElbow": [
+        0,
+        1,
+        -5
+      ],
+      "leftKnee": [
+        0,
+        1,
+        -5
+      ],
+      "leftFoot": [
+        0,
+        1,
+        -5
+      ],
+      "leftShoulder": [
+        0,
+        2,
+        -5
+      ],
+      "leftIndex": [
+        0,
+        1,
+        -5
+      ],
+      "rightPalm": [
+        0,
+        1,
+        -6
+      ],
+      "rightElbow": [
+        0,
+        1,
+        -5
+      ],
+      "rightKnee": [
+        0,
+        1,
+        -5
+      ],
+      "rightFoot": [
+        0,
+        1,
+        -5
+      ],
+      "rightShoulder": [
+        0,
+        2,
+        -5
+      ],
+      "rightIndex": [
+        0,
+        1,
+        -5
+      ],
+      "leftThumb": [
+        0,
+        2,
+        -5
+      ],
+      "rightThumb": [
+        0,
+        2,
+        -5
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        141,
+        142
+      ],
+      "hips": [
+        87,
+        88
+      ],
+      "leftPalm": [
+        81,
+        82
+      ],
+      "rightPalm": [
+        81,
+        82
+      ],
+      "leftElbow": [
+        104,
+        105
+      ],
+      "rightElbow": [
+        104,
+        105
+      ],
+      "leftKnee": [
+        49,
+        50
+      ],
+      "rightKnee": [
+        49,
+        50
+      ],
+      "leftFoot": [
+        13,
+        14
+      ],
+      "rightFoot": [
+        13,
+        14
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      82,
+      82
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 5
+  },
+  "toes": {
+    "label": "발가락 굽히기",
+    "kind": "pose",
+    "duration": 0.49,
+    "finalPose": "toes",
+    "changedCm": {},
+    "rangeYcm": {},
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 6
+  },
+  "heel": {
+    "label": "뒤꿈치 들기",
+    "kind": "pose",
+    "duration": 0.64,
+    "finalPose": "heel",
+    "changedCm": {
+      "head": [
+        0,
+        3,
+        6
+      ],
+      "hips": [
+        0,
+        3,
+        5
+      ],
+      "leftPalm": [
+        0,
+        3,
+        5
+      ],
+      "leftElbow": [
+        0,
+        4,
+        6
+      ],
+      "leftKnee": [
+        0,
+        3,
+        6
+      ],
+      "leftFoot": [
+        0,
+        3,
+        6
+      ],
+      "leftShoulder": [
+        0,
+        4,
+        6
+      ],
+      "leftIndex": [
+        0,
+        3,
+        6
+      ],
+      "rightPalm": [
+        0,
+        3,
+        5
+      ],
+      "rightElbow": [
+        0,
+        4,
+        6
+      ],
+      "rightKnee": [
+        0,
+        3,
+        6
+      ],
+      "rightFoot": [
+        0,
+        3,
+        6
+      ],
+      "rightShoulder": [
+        0,
+        4,
+        6
+      ],
+      "rightIndex": [
+        0,
+        3,
+        6
+      ],
+      "leftThumb": [
+        0,
+        4,
+        6
+      ],
+      "rightThumb": [
+        0,
+        4,
+        6
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        141,
+        144
+      ],
+      "hips": [
+        87,
+        90
+      ],
+      "leftPalm": [
+        81,
+        84
+      ],
+      "rightPalm": [
+        81,
+        84
+      ],
+      "leftElbow": [
+        104,
+        108
+      ],
+      "rightElbow": [
+        104,
+        108
+      ],
+      "leftKnee": [
+        49,
+        52
+      ],
+      "rightKnee": [
+        49,
+        52
+      ],
+      "leftFoot": [
+        13,
+        16
+      ],
+      "rightFoot": [
+        13,
+        16
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      84,
+      84
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 7
+  },
+  "bow": {
+    "label": "허리 숙이기",
+    "kind": "pose",
+    "duration": 0.51,
+    "finalPose": "bow",
+    "changedCm": {
+      "head": [
+        0,
+        -18,
+        41
+      ],
+      "leftPalm": [
+        -1,
+        -10,
+        19
+      ],
+      "leftElbow": [
+        0,
+        -9,
+        26
+      ],
+      "leftShoulder": [
+        0,
+        -10,
+        31
+      ],
+      "leftIndex": [
+        -1,
+        -10,
+        18
+      ],
+      "rightPalm": [
+        1,
+        -10,
+        19
+      ],
+      "rightElbow": [
+        0,
+        -9,
+        26
+      ],
+      "rightShoulder": [
+        0,
+        -10,
+        31
+      ],
+      "rightIndex": [
+        1,
+        -10,
+        18
+      ],
+      "leftThumb": [
+        -1,
+        -11,
+        18
+      ],
+      "rightThumb": [
+        2,
+        -11,
+        18
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        123,
+        141
+      ],
+      "leftPalm": [
+        71,
+        81
+      ],
+      "rightPalm": [
+        71,
+        81
+      ],
+      "leftElbow": [
+        95,
+        104
+      ],
+      "rightElbow": [
+        95,
+        104
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        4,
+        46
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 46,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      71,
+      71
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 6
+  },
+  "leanback": {
+    "label": "허리 젖히기",
+    "kind": "pose",
+    "duration": 0.41,
+    "finalPose": "leanback",
+    "changedCm": {
+      "head": [
+        0,
+        -4,
+        -17
+      ],
+      "leftPalm": [
+        -1,
+        -3,
+        -5
+      ],
+      "leftElbow": [
+        0,
+        -3,
+        -8
+      ],
+      "leftShoulder": [
+        0,
+        -3,
+        -11
+      ],
+      "leftIndex": [
+        0,
+        -2,
+        -4
+      ],
+      "rightPalm": [
+        0,
+        -3,
+        -6
+      ],
+      "rightElbow": [
+        0,
+        -3,
+        -8
+      ],
+      "rightShoulder": [
+        0,
+        -3,
+        -11
+      ],
+      "rightIndex": [
+        -1,
+        -2,
+        -4
+      ],
+      "leftThumb": [
+        0,
+        -2,
+        -4
+      ],
+      "rightThumb": [
+        0,
+        -1,
+        -5
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        137,
+        140
+      ],
+      "leftPalm": [
+        78,
+        80
+      ],
+      "rightPalm": [
+        78,
+        80
+      ],
+      "leftElbow": [
+        101,
+        104
+      ],
+      "rightElbow": [
+        101,
+        104
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        -33,
+        -5
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": -33,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      78,
+      78
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 5
+  },
+  "leanside": {
+    "label": "옆으로 기울이기",
+    "kind": "pose",
+    "duration": 0.43,
+    "finalPose": "leanside",
+    "changedCm": {
+      "head": [
+        16,
+        -4,
+        0
+      ],
+      "leftPalm": [
+        6,
+        -8,
+        0
+      ],
+      "leftElbow": [
+        8,
+        -7,
+        0
+      ],
+      "leftShoulder": [
+        9,
+        -7,
+        0
+      ],
+      "leftIndex": [
+        6,
+        -8,
+        0
+      ],
+      "rightPalm": [
+        -6,
+        11,
+        0
+      ],
+      "rightElbow": [
+        2,
+        7,
+        0
+      ],
+      "rightShoulder": [
+        11,
+        4,
+        0
+      ],
+      "rightIndex": [
+        -10,
+        12,
+        0
+      ],
+      "leftThumb": [
+        7,
+        -7,
+        0
+      ],
+      "rightThumb": [
+        -8,
+        12,
+        0
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        137,
+        140
+      ],
+      "leftPalm": [
+        73,
+        80
+      ],
+      "rightPalm": [
+        82,
+        92
+      ],
+      "leftElbow": [
+        97,
+        103
+      ],
+      "rightElbow": [
+        105,
+        111
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      73,
+      92
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 5
+  },
+  "turn": {
+    "label": "몸통 돌리기",
+    "kind": "pose",
+    "duration": 0.39,
+    "finalPose": "turn",
+    "changedCm": {
+      "leftPalm": [
+        -5,
+        0,
+        -17
+      ],
+      "leftElbow": [
+        -6,
+        0,
+        -10
+      ],
+      "leftShoulder": [
+        -5,
+        0,
+        -8
+      ],
+      "leftIndex": [
+        -2,
+        0,
+        -16
+      ],
+      "rightPalm": [
+        7,
+        -1,
+        14
+      ],
+      "rightElbow": [
+        3,
+        0,
+        11
+      ],
+      "rightShoulder": [
+        1,
+        0,
+        9
+      ],
+      "rightIndex": [
+        8,
+        0,
+        13
+      ],
+      "leftThumb": [
+        -1,
+        0,
+        -17
+      ],
+      "rightThumb": [
+        10,
+        0,
+        12
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        80,
+        81
+      ],
+      "rightPalm": [
+        80,
+        81
+      ],
+      "leftElbow": [
+        104,
+        104
+      ],
+      "rightElbow": [
+        104,
+        104
+      ]
+    },
+    "ranges": {
+      "headYaw": [
+        6,
+        40
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 40,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      80
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 5
+  },
+  "headturn": {
+    "label": "고개 돌리기",
+    "kind": "pose",
+    "duration": 0.47,
+    "finalPose": "headturn",
+    "changedCm": {},
+    "rangeYcm": {},
+    "ranges": {
+      "headYaw": [
+        6,
+        60
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 60,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 6
+  },
+  "nod": {
+    "label": "고개 숙이기",
+    "kind": "pose",
+    "duration": 0.42,
+    "finalPose": "nod",
+    "changedCm": {},
+    "rangeYcm": {},
+    "ranges": {
+      "headPitch": [
+        5,
+        35
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 35,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 5
+  },
+  "headup": {
+    "label": "고개 들기",
+    "kind": "pose",
+    "duration": 0.42,
+    "finalPose": "headup",
+    "changedCm": {},
+    "rangeYcm": {},
+    "ranges": {
+      "headPitch": [
+        -35,
+        -5
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": -35,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 5
+  },
+  "tilt": {
+    "label": "갸웃하기",
+    "kind": "pose",
+    "duration": 0.4,
+    "finalPose": "tilt",
+    "changedCm": {},
+    "rangeYcm": {},
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 5
+  },
+  "walkstep": {
+    "label": "걷는 순간",
+    "kind": "pose",
+    "duration": 1.03,
+    "finalPose": "walkstep",
+    "changedCm": {
+      "head": [
+        -1,
+        -4,
+        3
+      ],
+      "hips": [
+        0,
+        -4,
+        0
+      ],
+      "leftPalm": [
+        -2,
+        -2,
+        -18
+      ],
+      "leftElbow": [
+        -1,
+        -1,
+        -10
+      ],
+      "leftKnee": [
+        0,
+        0,
+        17
+      ],
+      "leftFoot": [
+        -1,
+        1,
+        28
+      ],
+      "leftShoulder": [
+        -1,
+        -3,
+        0
+      ],
+      "leftIndex": [
+        -3,
+        -2,
+        -20
+      ],
+      "rightPalm": [
+        4,
+        8,
+        28
+      ],
+      "rightElbow": [
+        0,
+        -2,
+        11
+      ],
+      "rightKnee": [
+        0,
+        -4,
+        -7
+      ],
+      "rightFoot": [
+        1,
+        3,
+        -26
+      ],
+      "rightShoulder": [
+        0,
+        -3,
+        3
+      ],
+      "rightIndex": [
+        6,
+        12,
+        33
+      ],
+      "leftThumb": [
+        -2,
+        -2,
+        -21
+      ],
+      "rightThumb": [
+        6,
+        11,
+        29
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        136,
+        141
+      ],
+      "hips": [
+        82,
+        87
+      ],
+      "leftPalm": [
+        76,
+        81
+      ],
+      "rightPalm": [
+        80,
+        89
+      ],
+      "leftElbow": [
+        100,
+        104
+      ],
+      "rightElbow": [
+        100,
+        104
+      ],
+      "leftKnee": [
+        48,
+        54
+      ],
+      "rightKnee": [
+        45,
+        49
+      ],
+      "leftFoot": [
+        14,
+        18
+      ],
+      "rightFoot": [
+        13,
+        20
+      ]
+    },
+    "solePeakCm": [
+      3,
+      3
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 2,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      79,
+      89
+    ],
+    "bendDeg": {
+      "leftKnee": 14,
+      "leftElbow": 17,
+      "rightKnee": 27,
+      "rightElbow": 37
+    },
+    "samples": 10
+  },
+  "runstep": {
+    "label": "뛰는 순간",
+    "kind": "pose",
+    "duration": 0.73,
+    "finalPose": "runstep",
+    "changedCm": {
+      "head": [
+        2,
+        -7,
+        13
+      ],
+      "hips": [
+        0,
+        -5,
+        0
+      ],
+      "leftPalm": [
+        -1,
+        8,
+        3
+      ],
+      "leftElbow": [
+        8,
+        7,
+        -6
+      ],
+      "leftKnee": [
+        4,
+        11,
+        29
+      ],
+      "leftFoot": [
+        2,
+        16,
+        14
+      ],
+      "leftShoulder": [
+        1,
+        -5,
+        11
+      ],
+      "leftIndex": [
+        -5,
+        16,
+        3
+      ],
+      "rightPalm": [
+        12,
+        27,
+        32
+      ],
+      "rightElbow": [
+        -3,
+        -2,
+        14
+      ],
+      "rightKnee": [
+        -2,
+        -1,
+        -17
+      ],
+      "rightFoot": [
+        -7,
+        18,
+        -47
+      ],
+      "rightShoulder": [
+        1,
+        -4,
+        8
+      ],
+      "rightIndex": [
+        17,
+        38,
+        30
+      ],
+      "leftThumb": [
+        -3,
+        11,
+        3
+      ],
+      "rightThumb": [
+        16,
+        37,
+        31
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        134,
+        147
+      ],
+      "hips": [
+        82,
+        94
+      ],
+      "leftPalm": [
+        79,
+        91
+      ],
+      "rightPalm": [
+        80,
+        108
+      ],
+      "leftElbow": [
+        103,
+        114
+      ],
+      "rightElbow": [
+        102,
+        112
+      ],
+      "leftKnee": [
+        48,
+        60
+      ],
+      "rightKnee": [
+        47,
+        55
+      ],
+      "leftFoot": [
+        13,
+        29
+      ],
+      "rightFoot": [
+        13,
+        31
+      ]
+    },
+    "ranges": {
+      "leftIndexCurlPct": [
+        2,
+        36
+      ],
+      "rightIndexCurlPct": [
+        2,
+        36
+      ]
+    },
+    "solePeakCm": [
+      12,
+      21
+    ],
+    "soleEndCm": [
+      12,
+      21
+    ],
+    "feetOnFloor": [],
+    "headPitch": 5,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      89,
+      108
+    ],
+    "bendDeg": {
+      "leftKnee": 86,
+      "leftElbow": 91,
+      "rightKnee": 34,
+      "rightElbow": 99
+    },
+    "samples": 8
+  },
+  "lively": {
+    "label": "신난 자세",
+    "kind": "pose",
+    "duration": 0.77,
+    "finalPose": "lively",
+    "changedCm": {
+      "head": [
+        -5,
+        -1,
+        1
+      ],
+      "leftPalm": [
+        -11,
+        95,
+        7
+      ],
+      "leftElbow": [
+        4,
+        49,
+        6
+      ],
+      "leftKnee": [
+        4,
+        2,
+        15
+      ],
+      "leftFoot": [
+        2,
+        4,
+        6
+      ],
+      "leftShoulder": [
+        -4,
+        6,
+        2
+      ],
+      "leftIndex": [
+        -14,
+        112,
+        5
+      ],
+      "rightPalm": [
+        7,
+        12,
+        6
+      ],
+      "rightElbow": [
+        -16,
+        4,
+        2
+      ],
+      "rightShoulder": [
+        -4,
+        -2,
+        0
+      ],
+      "rightIndex": [
+        13,
+        18,
+        9
+      ],
+      "leftThumb": [
+        -15,
+        104,
+        1
+      ],
+      "rightThumb": [
+        11,
+        20,
+        6
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        139,
+        140
+      ],
+      "leftPalm": [
+        81,
+        176
+      ],
+      "rightPalm": [
+        81,
+        93
+      ],
+      "leftElbow": [
+        105,
+        153
+      ],
+      "rightElbow": [
+        104,
+        108
+      ],
+      "leftKnee": [
+        49,
+        51
+      ],
+      "rightKnee": [
+        48,
+        49
+      ],
+      "leftFoot": [
+        13,
+        17
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": -3,
+    "headYaw": 2,
+    "yaw": 0,
+    "palmHeightsCm": [
+      176,
+      93
+    ],
+    "bendDeg": {
+      "leftKnee": 47,
+      "leftElbow": 50,
+      "rightKnee": 6,
+      "rightElbow": 88
+    },
+    "samples": 8
+  },
+  "wave": {
+    "label": "왼손을 들어 멈춘 자세",
+    "kind": "pose",
+    "duration": 0.82,
+    "finalPose": "wave",
+    "changedCm": {
+      "head": [
+        -4,
+        -1,
+        1
+      ],
+      "leftPalm": [
+        -8,
+        59,
+        9
+      ],
+      "leftElbow": [
+        8,
+        13,
+        15
+      ],
+      "leftKnee": [
+        4,
+        2,
+        15
+      ],
+      "leftFoot": [
+        2,
+        4,
+        6
+      ],
+      "leftShoulder": [
+        -3,
+        3,
+        1
+      ],
+      "leftIndex": [
+        -9,
+        77,
+        9
+      ],
+      "rightPalm": [
+        -2,
+        -3,
+        -1
+      ],
+      "rightElbow": [
+        -3,
+        -2,
+        0
+      ],
+      "rightShoulder": [
+        -3,
+        -2,
+        0
+      ],
+      "rightIndex": [
+        -2,
+        -3,
+        -1
+      ],
+      "leftThumb": [
+        -11,
+        70,
+        7
+      ],
+      "rightThumb": [
+        -2,
+        -2,
+        -1
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        139,
+        140
+      ],
+      "leftPalm": [
+        81,
+        140
+      ],
+      "leftElbow": [
+        104,
+        117
+      ],
+      "leftKnee": [
+        49,
+        51
+      ],
+      "rightKnee": [
+        48,
+        49
+      ],
+      "leftFoot": [
+        13,
+        17
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": -2,
+    "headYaw": 2,
+    "yaw": 0,
+    "palmHeightsCm": [
+      140,
+      78
+    ],
+    "bendDeg": {
+      "leftKnee": 45,
+      "leftElbow": 143,
+      "rightKnee": 6,
+      "rightElbow": 10
+    },
+    "samples": 9
+  },
+  "vsign": {
+    "label": "브이",
+    "kind": "pose",
+    "duration": 0.89,
+    "finalPose": "vsign",
+    "changedCm": {
+      "head": [
+        -4,
+        -1,
+        1
+      ],
+      "leftPalm": [
+        -12,
+        58,
+        12
+      ],
+      "leftElbow": [
+        2,
+        11,
+        18
+      ],
+      "leftKnee": [
+        4,
+        2,
+        15
+      ],
+      "leftFoot": [
+        2,
+        4,
+        6
+      ],
+      "leftShoulder": [
+        -3,
+        3,
+        2
+      ],
+      "leftIndex": [
+        -15,
+        75,
+        12
+      ],
+      "rightPalm": [
+        7,
+        12,
+        6
+      ],
+      "rightElbow": [
+        -15,
+        5,
+        2
+      ],
+      "rightShoulder": [
+        -4,
+        -1,
+        0
+      ],
+      "rightIndex": [
+        13,
+        18,
+        9
+      ],
+      "leftThumb": [
+        -11,
+        65,
+        13
+      ],
+      "rightThumb": [
+        12,
+        20,
+        6
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        140
+      ],
+      "rightPalm": [
+        81,
+        93
+      ],
+      "leftElbow": [
+        104,
+        116
+      ],
+      "rightElbow": [
+        104,
+        109
+      ],
+      "leftKnee": [
+        49,
+        51
+      ],
+      "rightKnee": [
+        48,
+        49
+      ],
+      "leftFoot": [
+        13,
+        17
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": -2,
+    "headYaw": 2,
+    "yaw": 0,
+    "palmHeightsCm": [
+      139,
+      93
+    ],
+    "bendDeg": {
+      "leftKnee": 45,
+      "leftElbow": 142,
+      "rightKnee": 6,
+      "rightElbow": 86
+    },
+    "samples": 9
+  },
+  "thumbsup": {
+    "label": "엄지 척",
+    "kind": "pose",
+    "duration": 0.8,
+    "finalPose": "thumbsup",
+    "changedCm": {
+      "rightPalm": [
+        16,
+        37,
+        31
+      ],
+      "rightElbow": [
+        1,
+        5,
+        14
+      ],
+      "rightIndex": [
+        15,
+        48,
+        30
+      ],
+      "rightThumb": [
+        16,
+        53,
+        27
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        118
+      ],
+      "rightElbow": [
+        104,
+        109
+      ]
+    },
+    "ranges": {
+      "rightIndexCurlPct": [
+        3,
+        100
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      80,
+      118
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 88
+    },
+    "samples": 8
+  },
+  "cheeks": {
+    "label": "볼에 두 손",
+    "kind": "pose",
+    "duration": 0.85,
+    "finalPose": "cheeks",
+    "changedCm": {
+      "leftPalm": [
+        -12,
+        58,
+        9
+      ],
+      "leftElbow": [
+        -6,
+        13,
+        23
+      ],
+      "leftShoulder": [
+        1,
+        2,
+        3
+      ],
+      "leftIndex": [
+        -7,
+        75,
+        2
+      ],
+      "rightPalm": [
+        12,
+        61,
+        11
+      ],
+      "rightElbow": [
+        4,
+        15,
+        24
+      ],
+      "rightShoulder": [
+        -1,
+        3,
+        3
+      ],
+      "rightIndex": [
+        8,
+        79,
+        6
+      ],
+      "leftThumb": [
+        -10,
+        68,
+        0
+      ],
+      "rightThumb": [
+        12,
+        71,
+        2
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        140
+      ],
+      "rightPalm": [
+        81,
+        142
+      ],
+      "leftElbow": [
+        104,
+        117
+      ],
+      "rightElbow": [
+        104,
+        119
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 7,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      139,
+      142
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 142,
+      "rightKnee": 5,
+      "rightElbow": 138
+    },
+    "samples": 9
+  },
+  "behindhead": {
+    "label": "머리 뒤로 두 손",
+    "kind": "pose",
+    "duration": 0.96,
+    "finalPose": "behindhead",
+    "changedCm": {
+      "leftPalm": [
+        -12,
+        67,
+        -22
+      ],
+      "leftElbow": [
+        15,
+        43,
+        -2
+      ],
+      "leftShoulder": [
+        1,
+        5,
+        0
+      ],
+      "leftIndex": [
+        -19,
+        76,
+        -24
+      ],
+      "rightPalm": [
+        12,
+        67,
+        -22
+      ],
+      "rightElbow": [
+        -15,
+        43,
+        -2
+      ],
+      "rightShoulder": [
+        -1,
+        5,
+        0
+      ],
+      "rightIndex": [
+        19,
+        76,
+        -24
+      ],
+      "leftThumb": [
+        -16,
+        70,
+        -25
+      ],
+      "rightThumb": [
+        17,
+        70,
+        -25
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        157
+      ],
+      "rightPalm": [
+        81,
+        157
+      ],
+      "leftElbow": [
+        104,
+        147
+      ],
+      "rightElbow": [
+        104,
+        147
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": -7,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      148,
+      148
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 119,
+      "rightKnee": 5,
+      "rightElbow": 119
+    },
+    "samples": 10
+  },
+  "heart": {
+    "label": "가슴에 손",
+    "kind": "pose",
+    "duration": 0.78,
+    "finalPose": "heart",
+    "changedCm": {
+      "rightPalm": [
+        21,
+        42,
+        15
+      ],
+      "rightElbow": [
+        -4,
+        4,
+        12
+      ],
+      "rightIndex": [
+        27,
+        55,
+        10
+      ],
+      "rightThumb": [
+        22,
+        53,
+        7
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        123
+      ],
+      "rightElbow": [
+        104,
+        108
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        0,
+        8
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 8,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      80,
+      123
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 122
+    },
+    "samples": 8
+  },
+  "hands_heart": {
+    "label": "두 손으로 하트",
+    "kind": "pose",
+    "duration": 0.69,
+    "finalPose": "hands_heart",
+    "changedCm": {
+      "leftPalm": [
+        -16,
+        43,
+        23
+      ],
+      "leftElbow": [
+        1,
+        4,
+        12
+      ],
+      "leftIndex": [
+        -22,
+        53,
+        20
+      ],
+      "rightPalm": [
+        16,
+        43,
+        23
+      ],
+      "rightElbow": [
+        -1,
+        4,
+        12
+      ],
+      "rightIndex": [
+        22,
+        53,
+        20
+      ],
+      "leftThumb": [
+        -22,
+        43,
+        18
+      ],
+      "rightThumb": [
+        23,
+        43,
+        18
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        124
+      ],
+      "rightPalm": [
+        81,
+        124
+      ],
+      "leftElbow": [
+        104,
+        108
+      ],
+      "rightElbow": [
+        104,
+        108
+      ]
+    },
+    "ranges": {
+      "fingertipGapMm": [
+        5,
+        406
+      ],
+      "leftIndexCurlPct": [
+        3,
+        38
+      ],
+      "rightIndexCurlPct": [
+        3,
+        38
+      ],
+      "handClosures": 1
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      124,
+      124
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 103,
+      "rightKnee": 5,
+      "rightElbow": 103
+    },
+    "samples": 8
+  },
+  "finger_heart": {
+    "label": "엄지와 검지로 손가락 하트",
+    "kind": "pose",
+    "duration": 0.73,
+    "finalPose": "finger_heart",
+    "changedCm": {
+      "rightPalm": [
+        11,
+        48,
+        23
+      ],
+      "rightElbow": [
+        0,
+        7,
+        16
+      ],
+      "rightIndex": [
+        12,
+        64,
+        23
+      ],
+      "rightThumb": [
+        10,
+        62,
+        19
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        129
+      ],
+      "rightElbow": [
+        104,
+        111
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      129
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 112
+    },
+    "samples": 8
+  },
+  "overhead_heart": {
+    "label": "머리 위로 큰 하트",
+    "kind": "pose",
+    "duration": 0.78,
+    "finalPose": "overhead_heart",
+    "changedCm": {
+      "leftPalm": [
+        -15,
+        88,
+        7
+      ],
+      "leftElbow": [
+        7,
+        47,
+        9
+      ],
+      "leftShoulder": [
+        1,
+        5,
+        2
+      ],
+      "leftIndex": [
+        -22,
+        95,
+        6
+      ],
+      "rightPalm": [
+        15,
+        88,
+        7
+      ],
+      "rightElbow": [
+        -7,
+        47,
+        9
+      ],
+      "rightShoulder": [
+        -1,
+        5,
+        2
+      ],
+      "rightIndex": [
+        22,
+        95,
+        6
+      ],
+      "leftThumb": [
+        -18,
+        90,
+        4
+      ],
+      "rightThumb": [
+        19,
+        90,
+        4
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        169
+      ],
+      "rightPalm": [
+        81,
+        169
+      ],
+      "leftElbow": [
+        105,
+        151
+      ],
+      "rightElbow": [
+        105,
+        151
+      ]
+    },
+    "ranges": {
+      "fingertipGapMm": [
+        3,
+        914
+      ],
+      "handClosures": 1
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      169,
+      169
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 65,
+      "rightKnee": 5,
+      "rightElbow": 65
+    },
+    "samples": 8
+  },
+  "cheer": {
+    "label": "두 주먹 들고 응원하기",
+    "kind": "pose",
+    "duration": 0.76,
+    "finalPose": "cheer",
+    "changedCm": {
+      "leftPalm": [
+        -8,
+        49,
+        16
+      ],
+      "leftElbow": [
+        4,
+        4,
+        10
+      ],
+      "leftIndex": [
+        -9,
+        58,
+        17
+      ],
+      "rightPalm": [
+        8,
+        49,
+        16
+      ],
+      "rightElbow": [
+        -4,
+        4,
+        10
+      ],
+      "rightIndex": [
+        9,
+        58,
+        17
+      ],
+      "leftThumb": [
+        -9,
+        58,
+        17
+      ],
+      "rightThumb": [
+        10,
+        58,
+        17
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        130
+      ],
+      "rightPalm": [
+        81,
+        130
+      ],
+      "leftElbow": [
+        104,
+        108
+      ],
+      "rightElbow": [
+        104,
+        108
+      ]
+    },
+    "ranges": {
+      "leftIndexCurlPct": [
+        3,
+        91
+      ],
+      "rightIndexCurlPct": [
+        3,
+        91
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      130,
+      130
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 124,
+      "rightKnee": 5,
+      "rightElbow": 124
+    },
+    "samples": 8
+  },
+  "good_luck": {
+    "label": "가슴 앞에서 작게 파이팅",
+    "kind": "pose",
+    "duration": 0.73,
+    "finalPose": "good_luck",
+    "changedCm": {
+      "rightPalm": [
+        15,
+        45,
+        18
+      ],
+      "rightElbow": [
+        -4,
+        4,
+        11
+      ],
+      "rightIndex": [
+        16,
+        54,
+        19
+      ],
+      "rightThumb": [
+        17,
+        54,
+        18
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        126
+      ],
+      "rightElbow": [
+        104,
+        108
+      ]
+    },
+    "ranges": {
+      "rightIndexCurlPct": [
+        3,
+        91
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      126
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 118
+    },
+    "samples": 8
+  },
+  "open_arms": {
+    "label": "안아주듯 양팔 내밀기",
+    "kind": "pose",
+    "duration": 0.55,
+    "finalPose": "open_arms",
+    "changedCm": {
+      "leftPalm": [
+        11,
+        37,
+        30
+      ],
+      "leftElbow": [
+        10,
+        9,
+        12
+      ],
+      "leftIndex": [
+        6,
+        49,
+        32
+      ],
+      "rightPalm": [
+        -11,
+        37,
+        30
+      ],
+      "rightElbow": [
+        -10,
+        9,
+        12
+      ],
+      "rightIndex": [
+        -6,
+        49,
+        32
+      ],
+      "leftThumb": [
+        9,
+        48,
+        27
+      ],
+      "rightThumb": [
+        -8,
+        48,
+        27
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        118
+      ],
+      "rightPalm": [
+        81,
+        118
+      ],
+      "leftElbow": [
+        104,
+        113
+      ],
+      "rightElbow": [
+        104,
+        113
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      118,
+      118
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 53,
+      "rightKnee": 5,
+      "rightElbow": 53
+    },
+    "samples": 6
+  },
+  "please": {
+    "label": "두 손 모아 부탁하기",
+    "kind": "pose",
+    "duration": 0.71,
+    "finalPose": "please",
+    "changedCm": {
+      "leftPalm": [
+        -21,
+        42,
+        21
+      ],
+      "leftElbow": [
+        1,
+        5,
+        13
+      ],
+      "leftIndex": [
+        -21,
+        60,
+        20
+      ],
+      "rightPalm": [
+        21,
+        42,
+        21
+      ],
+      "rightElbow": [
+        -1,
+        5,
+        13
+      ],
+      "rightIndex": [
+        21,
+        60,
+        20
+      ],
+      "leftThumb": [
+        -21,
+        52,
+        22
+      ],
+      "rightThumb": [
+        22,
+        52,
+        22
+      ]
+    },
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        123
+      ],
+      "rightPalm": [
+        81,
+        123
+      ],
+      "leftElbow": [
+        104,
+        109
+      ],
+      "rightElbow": [
+        104,
+        109
+      ]
+    },
+    "ranges": {
+      "fingertipGapMm": [
+        13,
+        413
+      ],
+      "handClosures": 1
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      123,
+      123
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 107,
+      "rightKnee": 5,
+      "rightElbow": 107
+    },
+    "samples": 8
+  },
+  "listening": {
+    "label": "귀에 손 모아 듣기",
+    "kind": "pose",
+    "duration": 0.84,
+    "finalPose": "listening",
+    "changedCm": {
+      "rightPalm": [
+        7,
+        62,
+        2
+      ],
+      "rightElbow": [
+        -14,
+        21,
+        17
+      ],
+      "rightShoulder": [
+        -1,
+        3,
+        1
+      ],
+      "rightIndex": [
+        7,
+        79,
+        0
+      ],
+      "rightThumb": [
+        9,
+        73,
+        -1
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        144
+      ],
+      "rightElbow": [
+        104,
+        125
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      143
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 148
+    },
+    "samples": 9
+  },
+  "salute": {
+    "label": "손을 이마에 대고 경례",
+    "kind": "pose",
+    "duration": 0.78,
+    "finalPose": "salute",
+    "changedCm": {
+      "rightPalm": [
+        8,
+        65,
+        11
+      ],
+      "rightElbow": [
+        -18,
+        26,
+        12
+      ],
+      "rightShoulder": [
+        -1,
+        4,
+        1
+      ],
+      "rightIndex": [
+        14,
+        80,
+        9
+      ],
+      "rightThumb": [
+        11,
+        75,
+        1
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        146
+      ],
+      "rightElbow": [
+        104,
+        130
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      146
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 128
+    },
+    "samples": 8
+  },
+  "hand_mouth": {
+    "label": "입 가리고 웃기",
+    "kind": "pose",
+    "duration": 0.77,
+    "finalPose": "hand_mouth",
+    "changedCm": {
+      "rightPalm": [
+        20,
+        57,
+        15
+      ],
+      "rightElbow": [
+        4,
+        12,
+        20
+      ],
+      "rightIndex": [
+        25,
+        69,
+        10
+      ],
+      "rightThumb": [
+        22,
+        67,
+        9
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        138
+      ],
+      "rightElbow": [
+        104,
+        116
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      138
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 129
+    },
+    "samples": 8
+  },
+  "hush": {
+    "label": "입가에 검지 대고 쉿",
+    "kind": "pose",
+    "duration": 0.84,
+    "finalPose": "hush",
+    "changedCm": {
+      "rightPalm": [
+        20,
+        54,
+        14
+      ],
+      "rightElbow": [
+        -3,
+        12,
+        20
+      ],
+      "rightIndex": [
+        22,
+        71,
+        11
+      ],
+      "rightThumb": [
+        24,
+        60,
+        9
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        135
+      ],
+      "rightElbow": [
+        104,
+        116
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      135
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 131
+    },
+    "samples": 9
+  },
+  "one": {
+    "label": "검지로 하나 표시",
+    "kind": "pose",
+    "duration": 0.84,
+    "finalPose": "one",
+    "changedCm": {
+      "rightPalm": [
+        3,
+        51,
+        18
+      ],
+      "rightElbow": [
+        -5,
+        6,
+        12
+      ],
+      "rightIndex": [
+        1,
+        70,
+        17
+      ],
+      "rightThumb": [
+        -1,
+        60,
+        17
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        132
+      ],
+      "rightElbow": [
+        104,
+        110
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      132
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 115
+    },
+    "samples": 9
+  },
+  "pinky_promise": {
+    "label": "새끼손가락 펴서 약속",
+    "kind": "pose",
+    "duration": 0.84,
+    "finalPose": "pinky_promise",
+    "changedCm": {
+      "rightPalm": [
+        14,
+        46,
+        33
+      ],
+      "rightElbow": [
+        2,
+        9,
+        18
+      ],
+      "rightIndex": [
+        10,
+        57,
+        32
+      ],
+      "rightThumb": [
+        12,
+        57,
+        28
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        127
+      ],
+      "rightElbow": [
+        104,
+        113
+      ]
+    },
+    "ranges": {
+      "rightIndexCurlPct": [
+        3,
+        100
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      127
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 77
+    },
+    "samples": 9
+  },
+  "fist_bump": {
+    "label": "주먹 인사 내밀기",
+    "kind": "pose",
+    "duration": 0.84,
+    "finalPose": "fist_bump",
+    "changedCm": {
+      "rightPalm": [
+        12,
+        44,
+        41
+      ],
+      "rightElbow": [
+        -1,
+        15,
+        22
+      ],
+      "rightIndex": [
+        12,
+        53,
+        40
+      ],
+      "rightThumb": [
+        13,
+        47,
+        40
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        125
+      ],
+      "rightElbow": [
+        104,
+        119
+      ]
+    },
+    "ranges": {
+      "rightIndexCurlPct": [
+        3,
+        100
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      125
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 48
+    },
+    "samples": 9
+  },
+  "invite": {
+    "label": "손바닥 위로 손 내밀기",
+    "kind": "pose",
+    "duration": 0.64,
+    "finalPose": "invite",
+    "changedCm": {
+      "rightPalm": [
+        13,
+        28,
+        32
+      ],
+      "rightElbow": [
+        0,
+        4,
+        12
+      ],
+      "rightIndex": [
+        10,
+        40,
+        39
+      ],
+      "rightThumb": [
+        6,
+        37,
+        32
+      ]
+    },
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        109
+      ],
+      "rightElbow": [
+        104,
+        108
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      109
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 66
+    },
+    "samples": 7
+  },
+  "yes_nod": {
+    "label": "고개 두 번 끄덕이기",
+    "kind": "clip",
+    "duration": 1.42,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {},
+    "ranges": {
+      "headPitch": [
+        -3,
+        16
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 14
+  },
+  "no_shake": {
+    "label": "고개 좌우로 젓기",
+    "kind": "clip",
+    "duration": 1.52,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {},
+    "ranges": {
+      "headYaw": [
+        -19,
+        16
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 15
+  },
+  "bow_greeting": {
+    "label": "공손하게 숙여 인사하기",
+    "kind": "clip",
+    "duration": 2.45,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {
+      "head": [
+        138,
+        141
+      ],
+      "leftPalm": [
+        80,
+        88
+      ],
+      "rightPalm": [
+        80,
+        88
+      ],
+      "leftElbow": [
+        104,
+        108
+      ],
+      "rightElbow": [
+        104,
+        108
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        0,
+        35
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 23
+  },
+  "double_wave": {
+    "label": "두 손 같이 흔들어 인사",
+    "kind": "clip",
+    "duration": 3.52,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        139
+      ],
+      "rightPalm": [
+        81,
+        139
+      ],
+      "leftElbow": [
+        104,
+        117
+      ],
+      "rightElbow": [
+        104,
+        117
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 32
+  },
+  "clap": {
+    "label": "양손으로 세 번 박수",
+    "kind": "clip",
+    "duration": 2.83,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        123
+      ],
+      "rightPalm": [
+        81,
+        123
+      ],
+      "leftElbow": [
+        104,
+        109
+      ],
+      "rightElbow": [
+        104,
+        109
+      ]
+    },
+    "ranges": {
+      "fingertipGapMm": [
+        13,
+        422
+      ],
+      "handClosures": 3
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 26
+  },
+  "beckon": {
+    "label": "손가락 오므려 이리 오라는 손짓",
+    "kind": "clip",
+    "duration": 2.73,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {
+      "rightPalm": [
+        81,
+        122
+      ],
+      "rightElbow": [
+        104,
+        111
+      ]
+    },
+    "ranges": {
+      "rightIndexCurlPct": [
+        0,
+        96
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 25
+  },
+  "stretch": {
+    "label": "두 팔 위로 쭉 기지개",
+    "kind": "clip",
+    "duration": 4.12,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {
+      "head": [
+        140,
+        141
+      ],
+      "leftPalm": [
+        81,
+        179
+      ],
+      "rightPalm": [
+        81,
+        179
+      ],
+      "leftElbow": [
+        104,
+        155
+      ],
+      "rightElbow": [
+        104,
+        155
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        -13,
+        0
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 37
+  },
+  "encourage": {
+    "label": "양 주먹을 들썩이며 응원",
+    "kind": "clip",
+    "duration": 2.93,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        134
+      ],
+      "rightPalm": [
+        81,
+        134
+      ],
+      "leftElbow": [
+        104,
+        111
+      ],
+      "rightElbow": [
+        104,
+        111
+      ]
+    },
+    "ranges": {
+      "leftIndexCurlPct": [
+        2,
+        91
+      ],
+      "rightIndexCurlPct": [
+        2,
+        91
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 27
+  },
+  "shrug": {
+    "label": "두 손바닥 보이며 어깨 으쓱",
+    "kind": "clip",
+    "duration": 2.68,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        118
+      ],
+      "rightPalm": [
+        81,
+        118
+      ],
+      "leftElbow": [
+        104,
+        114
+      ],
+      "rightElbow": [
+        104,
+        114
+      ]
+    },
+    "solePeakCm": [
+      0,
+      0
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 25
+  },
+  "idle_breathe": {
+    "label": "숨 고르기",
+    "kind": "clip",
+    "duration": 6.98,
+    "finalPose": "held",
+    "changedCm": {},
+    "rangeYcm": {
+      "leftPalm": [
+        79,
+        83
+      ],
+      "rightPalm": [
+        81,
+        84
+      ],
+      "rightElbow": [
+        104,
+        106
+      ],
+      "leftKnee": [
+        49,
+        49
+      ],
+      "rightKnee": [
+        48,
+        49
+      ],
+      "leftFoot": [
+        13,
+        15
+      ],
+      "rightFoot": [
+        13,
+        15
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        -8,
+        3
+      ],
+      "headYaw": [
+        -6,
+        2
+      ]
+    },
+    "solePeakCm": [
+      2,
+      2
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 62
+  },
+  "point_right": {
+    "label": "오른손으로 가리키기",
+    "kind": "clip",
+    "duration": 4.18,
+    "finalPose": "held",
+    "changedCm": {},
+    "rangeYcm": {
+      "leftPalm": [
+        80,
+        81
+      ],
+      "rightPalm": [
+        81,
+        149
+      ],
+      "leftElbow": [
+        104,
+        105
+      ],
+      "rightElbow": [
+        104,
+        139
+      ],
+      "leftKnee": [
+        49,
+        49
+      ],
+      "rightKnee": [
+        49,
+        49
+      ],
+      "leftFoot": [
+        13,
+        15
+      ],
+      "rightFoot": [
+        13,
+        14
+      ]
+    },
+    "ranges": {
+      "headYaw": [
+        -15,
+        0
+      ]
+    },
+    "solePeakCm": [
+      2,
+      1
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 38
+  },
+  "sit_down": {
+    "label": "앉기",
+    "kind": "clip",
+    "duration": 3.01,
+    "finalPose": "sit",
+    "changedCm": {
+      "head": [
+        0,
+        -37,
+        0
+      ],
+      "hips": [
+        0,
+        -37,
+        0
+      ],
+      "leftPalm": [
+        -16,
+        -20,
+        24
+      ],
+      "leftElbow": [
+        3,
+        -33,
+        9
+      ],
+      "leftKnee": [
+        2,
+        0,
+        37
+      ],
+      "leftFoot": [
+        5,
+        0,
+        36
+      ],
+      "leftShoulder": [
+        0,
+        -36,
+        0
+      ],
+      "leftIndex": [
+        -16,
+        -16,
+        30
+      ],
+      "rightPalm": [
+        16,
+        -20,
+        24
+      ],
+      "rightElbow": [
+        -3,
+        -33,
+        10
+      ],
+      "rightKnee": [
+        -2,
+        0,
+        37
+      ],
+      "rightFoot": [
+        -5,
+        0,
+        36
+      ],
+      "rightShoulder": [
+        0,
+        -36,
+        0
+      ],
+      "rightIndex": [
+        16,
+        -16,
+        30
+      ],
+      "leftThumb": [
+        -18,
+        -18,
+        23
+      ],
+      "rightThumb": [
+        19,
+        -18,
+        24
+      ]
+    },
+    "rangeYcm": {
+      "head": [
+        104,
+        140
+      ],
+      "hips": [
+        50,
+        87
+      ],
+      "leftPalm": [
+        53,
+        81
+      ],
+      "rightPalm": [
+        59,
+        83
+      ],
+      "leftElbow": [
+        70,
+        105
+      ],
+      "rightElbow": [
+        70,
+        106
+      ],
+      "leftKnee": [
+        48,
+        52
+      ],
+      "rightKnee": [
+        47,
+        49
+      ],
+      "leftFoot": [
+        13,
+        17
+      ],
+      "rightFoot": [
+        13,
+        16
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        -7,
+        17
+      ]
+    },
+    "solePeakCm": [
+      4,
+      4
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      61,
+      61
+    ],
+    "bendDeg": {
+      "leftKnee": 94,
+      "leftElbow": 65,
+      "rightKnee": 94,
+      "rightElbow": 64
+    },
+    "samples": 28
+  },
+  "stand_up": {
+    "label": "일어서기",
+    "kind": "clip",
+    "duration": 3.22,
+    "finalPose": "drawing",
+    "changedCm": {},
+    "rangeYcm": {
+      "head": [
+        104,
+        141
+      ],
+      "hips": [
+        50,
+        87
+      ],
+      "leftPalm": [
+        61,
+        82
+      ],
+      "rightPalm": [
+        61,
+        84
+      ],
+      "leftElbow": [
+        70,
+        105
+      ],
+      "rightElbow": [
+        71,
+        107
+      ],
+      "leftKnee": [
+        47,
+        52
+      ],
+      "rightKnee": [
+        39,
+        52
+      ],
+      "leftFoot": [
+        13,
+        17
+      ],
+      "rightFoot": [
+        13,
+        17
+      ]
+    },
+    "ranges": {
+      "headPitch": [
+        -10,
+        5
+      ]
+    },
+    "solePeakCm": [
+      4,
+      4
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 29
+  },
+  "turn_left_90": {
+    "label": "왼쪽으로 돌기",
+    "kind": "clip",
+    "duration": 1.08,
+    "finalPose": "held",
+    "changedCm": {},
+    "rangeYcm": {
+      "leftPalm": [
+        79,
+        81
+      ],
+      "leftKnee": [
+        48,
+        50
+      ],
+      "rightKnee": [
+        48,
+        50
+      ],
+      "leftFoot": [
+        13,
+        18
+      ]
+    },
+    "ranges": {
+      "headYaw": [
+        0,
+        11
+      ]
+    },
+    "solePeakCm": [
+      5,
+      3
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 90,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 11
+  },
+  "walk_normal": {
+    "label": "걷기",
+    "kind": "clip",
+    "duration": 3.23,
+    "finalPose": "held",
+    "changedCm": {},
+    "rangeYcm": {
+      "head": [
+        131,
+        141
+      ],
+      "hips": [
+        78,
+        87
+      ],
+      "leftPalm": [
+        74,
+        83
+      ],
+      "rightPalm": [
+        73,
+        87
+      ],
+      "leftElbow": [
+        94,
+        104
+      ],
+      "rightElbow": [
+        96,
+        104
+      ],
+      "leftKnee": [
+        44,
+        53
+      ],
+      "rightKnee": [
+        44,
+        51
+      ],
+      "leftFoot": [
+        13,
+        26
+      ],
+      "rightFoot": [
+        13,
+        25
+      ]
+    },
+    "solePeakCm": [
+      10,
+      9
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 30
+  },
+  "wave_right": {
+    "label": "오른손 흔들기",
+    "kind": "clip",
+    "duration": 4.38,
+    "finalPose": "held",
+    "changedCm": {},
+    "rangeYcm": {
+      "head": [
+        139,
+        141
+      ],
+      "rightPalm": [
+        81,
+        143
+      ],
+      "leftElbow": [
+        102,
+        104
+      ],
+      "rightElbow": [
+        104,
+        122
+      ],
+      "leftKnee": [
+        48,
+        49
+      ],
+      "rightKnee": [
+        49,
+        50
+      ],
+      "leftFoot": [
+        13,
+        15
+      ],
+      "rightFoot": [
+        13,
+        16
+      ]
+    },
+    "solePeakCm": [
+      2,
+      3
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 40
+  },
+  "wave_left": {
+    "label": "왼손 흔들기",
+    "kind": "clip",
+    "duration": 4.38,
+    "finalPose": "held",
+    "changedCm": {},
+    "rangeYcm": {
+      "head": [
+        139,
+        141
+      ],
+      "leftPalm": [
+        81,
+        143
+      ],
+      "leftElbow": [
+        104,
+        122
+      ],
+      "rightElbow": [
+        102,
+        104
+      ],
+      "leftKnee": [
+        49,
+        50
+      ],
+      "rightKnee": [
+        48,
+        49
+      ],
+      "leftFoot": [
+        13,
+        16
+      ],
+      "rightFoot": [
+        13,
+        15
+      ]
+    },
+    "solePeakCm": [
+      3,
+      2
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 40
+  },
+  "point_left": {
+    "label": "왼손으로 가리키기",
+    "kind": "clip",
+    "duration": 4.18,
+    "finalPose": "held",
+    "changedCm": {},
+    "rangeYcm": {
+      "leftPalm": [
+        81,
+        149
+      ],
+      "rightPalm": [
+        80,
+        82
+      ],
+      "leftElbow": [
+        104,
+        139
+      ],
+      "rightElbow": [
+        104,
+        105
+      ],
+      "leftKnee": [
+        49,
+        49
+      ],
+      "rightKnee": [
+        49,
+        49
+      ],
+      "leftFoot": [
+        13,
+        14
+      ],
+      "rightFoot": [
+        13,
+        15
+      ]
+    },
+    "ranges": {
+      "headYaw": [
+        0,
+        15
+      ]
+    },
+    "solePeakCm": [
+      1,
+      2
+    ],
+    "soleEndCm": [
+      0,
+      0
+    ],
+    "feetOnFloor": [
+      "left",
+      "right"
+    ],
+    "headPitch": 0,
+    "headYaw": 0,
+    "yaw": 0,
+    "palmHeightsCm": [
+      81,
+      81
+    ],
+    "bendDeg": {
+      "leftKnee": 5,
+      "leftElbow": 10,
+      "rightKnee": 5,
+      "rightElbow": 10
+    },
+    "samples": 38
+  }
+}

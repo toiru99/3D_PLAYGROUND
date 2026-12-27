@@ -1,0 +1,24 @@
+{
+  "name": "moka-playground",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "모카의 방 · A little 3D room for conversation",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node tools/preview.mjs",
+    "dev": "node tools/build.mjs && node tools/preview.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run test && npm run build && node tools/check-release.mjs",
+    "connect": "node tools/build.mjs && node dist/moka-connect.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
