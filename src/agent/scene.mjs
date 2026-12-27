@@ -10,7 +10,7 @@ import {fixed} from './space.mjs'
 import {startStream} from './stream.mjs'
 import * as T from 'three'
 import {composition} from './composition.mjs'
-import {download} from './download.mjs'
+import {download,prefetch} from './download.mjs'
 import {Stage} from '../model/body/web/stage.js'
 import {Figure} from '../model/body/web/figure.js'
 import {Motion} from '../model/body/web/motion.js'
@@ -60,20 +60,23 @@ function entities(root,world){
 export async function createScene(canvas,manual,progress=()=>{}){
   progress(.045)
   const withRoom=true
+  const downloads=prefetch(),art=loadArt()
+  const yieldPage=()=>globalThis.scheduler?.yield?.()??new Promise(resolve=>setTimeout(resolve,0))
   const stage=new Stage(canvas,manual,()=>({...boxes.whole,high:withRoom?3.32:1.995}))
   stage.minHeight=.48
-  const art=loadArt()
   stage.key.shadow.mapSize.set(1024,1024)
   stage.r.shadowMap.autoUpdate=false
   stage.r.shadowMap.needsUpdate=true
   canvas.addEventListener('webglcontextrestored',()=>{stage.r.shadowMap.needsUpdate=true;stage.draw()})
   const windowLight=lightRoom(stage)
-  const {body,outfit,hair,clips,rig,suit,textures,files}=await download(progress,art,stage.color.ready)
+  const {body,outfit,hair,clips,rig,suit,textures,files}=await download(progress,art,stage.color.ready,downloads)
   const f=new Figure(body,rig)
   stage.dress(outfit.scene,true);f.wear(outfit,suit);f.motion=new Motion();stage.show(f)
   f.tailor=new Tailoring(f,T);stage.color.register(f.tailor.mesh)
   f.hair=stage.dress(hair.scene);f.nodes.head.add(f.hair);f.hair.position.fromArray(f.rig.at.head.pos).negate()
   stage.color.enabled=true
+  progress(.8)
+  await yieldPage()
   const props=new T.Group(),grid=new T.GridHelper(12,48,0x93869c,0x9993ac)
   grid.visible=false;grid.material.transparent=true;grid.material.opacity=.36;grid.material.depthWrite=false
   const studyRoom=withRoom?study(textures,stage.r,()=>a.simTime??0):null,point=listener(),cam=new T.PerspectiveCamera()
@@ -81,6 +84,8 @@ export async function createScene(canvas,manual,progress=()=>{}){
   stage.scene.add(grid,props,point)
   const shadows=withRoom?[]:[softShadow(),softShadow(),softShadow()]
   if(shadows.length)stage.scene.add(...shadows)
+  progress(.83)
+  await yieldPage()
   const a=new Actor(f,clips),contract=makeContract(f.rig.json,clips)
   f.pose(a.base,0);f.face({})
   progress(.85)
@@ -143,8 +148,8 @@ export async function createScene(canvas,manual,progress=()=>{}){
     if(view!=='whole'){
       eyeTarget.applyAxisAngle(new T.Vector3(0,1,0),draw.yaw*rad)
       v.mid.fromArray(b.mid).lerp(eyeTarget,Math.min(1,seated+.035))
-    }else v.mid.set(0,b.mid[1]-.173*seated+.063*rest,0)
-    v.high=Math.max(b.high-seated*(view==='whole'?.397:0),b.wide/stage.ratio)
+    }else v.mid.set(0,b.mid[1]-.211*seated+.101*rest,0)
+    v.high=Math.max(b.high-seated*(1-rest)*(view==='whole'?.325:0)-rest*(view==='whole'?.397:0),b.wide/stage.ratio)
     if(view==='whole'){
       const h=Math.max(325,stage.canvas.clientHeight)
       const reserve=Math.min(.287,(h<550?83:145)/h)
@@ -242,13 +247,43 @@ export async function createScene(canvas,manual,progress=()=>{}){
   let ready
   try{
     stage.r.setRenderTarget(stage.finish.target)
-    ready=stage.color.draw(stage,true)
+    ready=Promise.all([stage.color.draw(stage,true),
+      stage.r.compileAsync(stage.finish.fringe.layer,stage.finish.fringe.camera),
+      stage.r.compileAsync(stage.finish.scene,stage.finish.camera)])
   }finally{
     stage.r.setRenderTarget(null)
     stage.lab.restore()
   }
-  await Promise.all([ready,stage.r.compileAsync(stage.finish.scene,stage.finish.camera)])
-  progress(.95)
+  const linking=Promise.all([ready,stage.r.compileAsync(stage.finish.resolve.scene,stage.finish.camera)])
+  const maps=new Set(Object.values(textures))
+  stage.scene.traverse(o=>{
+    const m=o.material
+    if(m?.map)maps.add(m.map)
+    if(m?.normalMap)maps.add(m.normalMap)
+  })
+  let upload=performance.now()
+  for(const map of maps){
+    stage.r.initTexture(map)
+    if(performance.now()-upload>35){
+      await yieldPage()
+      upload=performance.now()
+    }
+  }
+  await linking
+  // Some drivers reflect all uniforms synchronously on the first draw
+  // even after asynchronous linking. Prime in short, interruptible batches.
+  const shaders=stage.r.info.programs?.slice()??[]
+  let stamp=performance.now()
+  for(let i=0;i<shaders.length;i++){
+    shaders[i].getUniforms?.()
+    if(performance.now()-stamp>42){
+      progress(.87+.09*(i+1)/shaders.length)
+      await yieldPage()
+      stamp=performance.now()
+    }
+  }
+  progress(.97)
+  await yieldPage()
   stage.preparing=false
   const resize=stage.size.bind(stage)
   stage.size=()=>{

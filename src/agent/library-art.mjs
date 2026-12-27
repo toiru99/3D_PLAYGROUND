@@ -2,6 +2,7 @@
 // furniture batch, depth and shadow passes. The illustration and type
 // below are original marks drawn in book space, independent of the camera.
 import * as T from 'three'
+import {roseColor} from './rose.mjs'
 const pi=Math.PI,tau=2*pi
 const W=2048,H=1600,S=364,V=316
 const editions=[
@@ -80,9 +81,9 @@ function image(){
   }
   editions.forEach(([title,press,color,foil],i)=>{
     g.save();g.translate((i%4)*S+9,Math.floor(i/4)*V+8)
-    g.fillStyle=hex(color)
+    g.fillStyle=hex(roseColor(color))
     g.fillRect(-6,-6,347,312)
-    g.fillStyle=g.strokeStyle=hex(foil)
+    g.fillStyle=g.strokeStyle=hex(foil===0x496657?0x74434b:foil)
     if(i%3!==0){outline(6,7,62,286,2);outline(11,12,52,276,1)}
     for(const y of [24,273]){g.fillRect(1,y,72,3);g.fillRect(1,y+6,72,1.5)}
     emblem(37,56,i,17)

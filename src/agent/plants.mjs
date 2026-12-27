@@ -152,12 +152,12 @@ export function botanical({put,cyl,ring,bar,ball,rnd}){
     }
     if(kind==='vine'){
       for(const sign of [-1,1]){
-        let p=point(.06,.244,pi/2+sign*.55)
+        let p=point(.06,.244,-pi/2+sign*.55)
         for(let i=0;i<13;i++){
           const t=i/12,s=sign*(.052+.026*Math.sin(9*t)+.164*t)
-          const p1=v(x+s*k,y+(.317-.93*t)*k,z+(.35+.083*t)*k)
+          const p1=v(x+s*k,y+(.317-.93*t)*k,z-(.35+.083*t)*k)
           stalk(p,p1,.004,stemPaint)
-          const a=pi/2+1.21*sign*(i%2?-1:1)
+          const a=-pi/2+1.21*sign*(i%2?-1:1)
           blade(put,p1,dir(a),.125*k,.058*k,.24,.97,rnd()-.5,leaves[(i+4)%8])
           p=p1
         }

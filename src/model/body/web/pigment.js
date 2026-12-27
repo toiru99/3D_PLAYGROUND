@@ -21,6 +21,7 @@ export function originalPigment(renderer){
       t.magFilter=LinearFilter;t.minFilter=LinearMipmapLinearFilter
       t.anisotropy=Math.min(4,renderer.capabilities.getMaxAnisotropy())
       t.needsUpdate=true
+      renderer.initTexture(t)
       map.value=t;available.value=1
     }catch(e){console.warn('Using material colours without the 01 detail layer.',e)}
   })()

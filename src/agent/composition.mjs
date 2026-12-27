@@ -92,11 +92,11 @@ export function composition(actor,room){
     if(Math.hypot(focus.x,focus.z)>1.32)return
     const middle=focus.multiplyScalar(shot.social?.085:.39)
     const drinking=shot.drinking??0
-    middle.y=mix(mix(.896,.83,shot.social),shot.focus.y-draw.position[1]-.135,drinking)
+    middle.y=mix(mix(.896,.83,shot.social),shot.focus.y-draw.position[1]-.16,drinking)
     v.mid.lerp(middle,w)
     v.yaw=v.yaw*(1-drinking)+shot.yaw*rad
     v.pitch=mix(v.pitch,shot.pitch,w)
-    v.high=mix(v.high,Math.max(mix(mix(2.084,1.964,shot.social),1.025,drinking),mix(1.5,.88,drinking)/ratio),w)
+    v.high=mix(v.high,Math.max(mix(mix(2.084,1.964,shot.social),1.115,drinking),mix(1.5,.88,drinking)/ratio),w)
   }
   function partner(cam,draw,P,base){
     const shot=current(),w=shot.social

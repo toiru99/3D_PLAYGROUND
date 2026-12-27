@@ -119,6 +119,57 @@ export function atelier({put,box,ball,bar,cyl,ring}){
       }
     }
   }
+  // The wall faces -Z. Keep the mobile against the panelling, clear of
+  // the pillow and outside the swept volume of the seated character.
+  function nightWall(){
+    for(let j=0;j<9;j++){
+      const x=(j-4)*.704
+      for(const s of [-1,1]){
+        box(x+s*.291,.383,2.742,.021,.496,.023,0xf4d6d4,.006)
+        box(x,.383+s*.24,2.742,.599,.021,.023,0xf4d6d4,.006)
+      }
+    }
+    for(const [y,h,col] of [[.668,.011,0xcd8e81],[.649,.026,sugar],[.755,.018,sugar],[.775,.009,0xd9a19c]]){
+      box(0,y,2.717,6.4,h,.022,col,.004)
+    }
+    const x=-2.56,z=2.659
+    const curve=t=>[x-.335*t,1.685+.093*t*t,z-.012*Math.cos(t*pi)]
+    line(Array.from({length:19},(_,i)=>curve(i/9-1)),.0047,0xbc7573)
+    for(let i=-2;i<=2;i++){
+      const k=Math.abs(i),top=curve(i*.466)
+      const h=[.089,.235,.181][k]
+      const foot=[top[0],top[1]-h,top[2]]
+      bar(top,foot,.0031,0xd99872)
+      for(let j=0;j<4;j++){
+        const t=j/4
+        ball(top[0],top[1]-t*h,top[2],.0095,.01,.0095,j%2?pink:0xfff0bf)
+      }
+      if(k){
+        star(foot[0],foot[1]-.049,foot[2],k===1?.061:.042,.247*i)
+        const q=foot[1]-.093
+        bar([foot[0],q,foot[2]],[foot[0],q-.048,foot[2]],.0025,0xd9a389)
+        ball(foot[0],q-.049,foot[2],.013,.018,.013,0xf08ca5)
+      }else{
+        const shape=new T.Shape()
+        shape.moveTo(.067,.104)
+        shape.bezierCurveTo(-.058,.165,-.172,.043,-.107,-.068)
+        shape.bezierCurveTo(-.073,-.13,.029,-.15,.092,-.074)
+        shape.bezierCurveTo(-.044,-.105,-.071,.069,.067,.104)
+        const moon=new T.ExtrudeGeometry(shape,{depth:.035,bevelThickness:.0055,bevelSize:.005,bevelSegments:3,curveSegments:18})
+        const y=foot[1]-.12
+        put(moon,0xffd590,[x,y,foot[2]+.02],[0,pi,.13],1.27)
+        star(x-.064,y+.011,foot[2],.042,.15)
+        line([[x+.083,y+.049,z-.037],[x+.098,y+.002,z-.037],[x+.073,y-.064,z-.037]],.0038,sugar,12)
+        ball(x+.049,y-.064,z-.037,.023,.009,.007,0xffa599)
+        ball(x+.073,y-.032,z-.037,.006,.009,.006,cocoa)
+      }
+    }
+    for(const s of [-1,1]){
+      const [u,v,w]=curve(s)
+      bar([u,v,2.788],[u,v,w],.011,0xc18375)
+      ball(u,v,w,.022,.019,.018,pink)
+    }
+  }
   function rabbit(x,y,z,size){
     const spot=(u,v,w)=>[x+u*size,y+v*size,z+w*size]
     const orb=(u,v,w,a,b,d,c,tilt=0)=>ball(...spot(u,v,w),size*a,size*b,size*d,c,[0,0,tilt])
@@ -148,5 +199,5 @@ export function atelier({put,box,ball,bar,cyl,ring}){
       orb(.107*Math.sin(a),.266+.089*Math.cos(a),.362,.011,.019,.012,0xffd674)
     }
   }
-  return {bow,rabbit,valance,garland,moulding,fringe}
+  return {bow,rabbit,valance,garland,moulding,fringe,nightWall}
 }

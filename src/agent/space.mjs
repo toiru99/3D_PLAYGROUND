@@ -8,7 +8,7 @@ export const furnishings={
     use:{interaction:'book',handle:[-.746,.829,-1.94],stateKey:'page'}},
   lamp:{name:'책상 조명',samples:[[-1.649,1.345,-2.267],[-1.647,1.202,-2.124],[-1.884,1.124,-2.26],[-1.785,.827,-2.17]],at:[-1.649,1.20,-2.26],stand:[-1.77,-1.32],yaw:0,
     use:{interaction:'button',handle:[-1.54,.849,-1.866],stateKey:'lampOn'}},
-  mug:{name:'청자 찻잔',at:[-1.28,.854,-1.938],stand:[-1.29,-1.32],yaw:0,
+  mug:{name:'금테 꽃무늬 찻잔',at:[-1.28,.854,-1.938],stand:[-1.29,-1.32],yaw:0,
     use:{interaction:'cup',rest:'mat',portions:24}},
   mat:{name:'책상 컵받침',samples:[[-1.28,.802,-1.85],[-1.367,.802,-1.938]],at:[-1.28,.801,-1.938],stand:[-1.29,-1.32],yaw:0,
     use:{interaction:'coaster',handle:[-1.28,.854,-1.938]}},
@@ -29,9 +29,10 @@ export const furnishings={
   rabbit:{name:'선반 위 딸기를 안은 토끼 인형',at:[1.438,1.615,-2.53],stand:[1.516,-1.089]},
   print:{name:'딸기와 흰 토끼 그림',at:[.828,1.827,-2.69],stand:[.63,-1.15]},
   cottage:{name:'분홍 지붕의 집 그림',at:[-1.633,1.76,2.689],stand:[-1.579,1.228]},
+  stars:{name:'침대 위 초승달과 별 모빌',at:[-2.567,1.462,2.654],stand:[-2.07,1.174]},
   balloon:{name:'열기구 그림',at:[.296,1.967,2.683],stand:[.2,1.84]},
   bear:{name:'잠든 곰 그림',at:[-3.098,1.965,-.467],stand:[-2.04,-.42]},
-  picture:{name:'장미 꽃병 그림',at:[3.15,1.47,.38],stand:[2.31,.34]},
+  picture:{name:'장미 꽃병 그림',at:[3.08,1.632,.369],stand:[2.31,.34]},
   sideboard:{name:'서랍장',at:[2.93,.74,.35],floor:[2.91,.35,.46,1.28],stand:[2.19,.48]},
   rug:{name:'꽃무늬 타원 러그',at:[0,.012,.12],stand:[0,.12]},
   shelf:{name:'선반',at:[-2.93,1.18,-.64],floor:[-2.95,-.64,.36,1.48],stand:[-2.14,-.52]},
@@ -39,7 +40,7 @@ export const furnishings={
     top:{at:[-1.468,.464,2.115],size:[2.076,1.09],sink:.041,pillow:-1,runner:.028,
       stops:[[-2.529,2.115,.107,1.116],[-2.223,2.111,.425,.748]]}},
   pillow:{name:'베개',at:[-2.187,.557,2.11],stand:[-2.17,1.205]},
-  painting:{name:'딸기 케이크 그림',at:[1.52,1.55,2.75],stand:[1.62,1.92]}
+  painting:{name:'딸기 케이크 그림',at:[1.52,1.55,2.692],stand:[1.62,1.92]}
 }
 export function roomWorld(){
   const entities={}

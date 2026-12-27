@@ -217,7 +217,6 @@ export function study(textures,renderer,elapsed=()=>0){
     for(let i=0;i<(j%2?9:5);i++)x+=book(x,y+.0215,-2.43,rnd(),i+(j-1)*9)
     if(!(j%2))stack(-2.442,y+.0215,-2.441,j===2?4:3)
   }
-  plant(-2.68,2.152,-2.45,.68,moss,'vine')
   batch('bookcase',null)
   // Right-hand sofa with piping, a throw and asymmetrically placed cushions.
   for(const x of [.63,2.25])for(const z of [-2.43,-1.88])foot(x,z,.185,.045)
@@ -307,6 +306,10 @@ export function study(textures,renderer,elapsed=()=>0){
   picture(1.52,1.55,2.735,1.02,.916,pi,1)
   picture(.296,1.967,2.735,.752,.817,pi,4)
   picture(-1.633,1.76,2.735,.866,.98,pi,2)
+  decor.nightWall()
+  box(-.644,1.346,2.634,.701,.047,.26,maple,.012)
+  stack(-.728,1.37,2.637,2,pi)
+  plant(-.423,1.37,2.631,.487,moss,'vine')
   batch('front',walls.front)
   box(0,3.204,0,wx,.06,wz,0xf6e5c8)
   batch('ceiling',[0,1,0])

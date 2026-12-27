@@ -1,3 +1,4 @@
+import {InkResolve} from './inkResolve.js'
 import {FringeInk} from './fringeInk.js'
 import {UnsignedInt248Type,DepthStencilFormat,HalfFloatType,UnsignedByteType,WebGLRenderTarget, DepthTexture, Camera, Scene, PlaneGeometry, ShaderMaterial, Mesh, Vector2, Vector3} from 'three'
 
@@ -9,6 +10,7 @@ export class Clay {
     const depth=new DepthTexture(1,1,UnsignedInt248Type)
     depth.format=DepthStencilFormat
     this.fringe=new FringeInk()
+    this.resolve=new InkResolve()
     const target=this.target=new WebGLRenderTarget(1,1,{type:r.extensions.has("EXT_color_buffer_float")?HalfFloatType:UnsignedByteType,depthTexture:depth,stencilBuffer:true})
     const u=this.u={scaleInk:{value:1},painted:{value:false},lines:{value:true},base:{value:target.texture},zmap:{value:target.depthTexture},px:{value:new Vector2()},params:{value:new Vector3()}}
     u.worldLayer={value:false}
@@ -117,7 +119,7 @@ export class Clay {
               // and where a free strand crosses a distant surface.
               mark=max(mark,smoothstep(.84,1.,edge)*smoothstep(.48,.92,inside));
               }
-              vec3 stroke=vec3(.016,.003,.006)+.009*color;
+              vec3 stroke=vec3(.024,.006,.008)+.011*color;
               if(lines) color=mix(color,stroke,.991*mark);
               color+=.008*grain(gl_FragCoord.xy)*sqrt(max(vec3(.003),color));
             } else color*=1.10*exp(-.195*a);
@@ -142,7 +144,8 @@ export class Clay {
             color+=light*glow/16.;
           }
           gl_FragColor=vec4(color,alpha);
-          #include <colorspace_fragment>
+          // Both the optional antialias pass and the canvas use display colour.
+          gl_FragColor=sRGBTransferOETF(gl_FragColor);
           gl_FragColor.rgb*=alpha;
         }`
     })
@@ -162,11 +165,14 @@ export class Clay {
     r.state.buffers.stencil.setMask(0xff)
     stage.color.draw(stage)
     this.fringe.draw(stage)
-    r.setRenderTarget(null)
+    const resolve=stage.lab?.budget>=1e6
+    if(resolve)this.resolve.begin(r,w,h)
+    else r.setRenderTarget(null)
     this.u.px.value.set(1/w,1/h)
     const [near,far]=stage.depthRange??[distance-1.6,distance+1.6]
     this.u.depthSpan.value=far-near
     this.u.params.value.set(near*far,far,high/h)
     r.render(this.scene,this.camera)
+    if(resolve)this.resolve.end(r,this.camera)
   }
 }

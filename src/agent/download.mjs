@@ -7,12 +7,21 @@ async function payload(id){
   if(!r.ok)throw Error('Asset '+id)
   return new Response(r.body.pipeThrough(new DecompressionStream('gzip')))
 }
-export async function download(progress,art,color){
+// Begin transfer before WebGL context creation. Authentication callbacks
+// never create a scene and never fetch the character.
+export function prefetch(){
+  return Object.fromEntries(['body','clothes','hair','rig'].map(name=>{
+    const loading=payload(name)
+    loading.catch(()=>{})
+    return [name,loading]
+  }))
+}
+export async function download(progress,art,color,downloads){
   const loader=new GLTFLoader(),files={}
   let fraction=.045
   const tick=weight=>progress(fraction+=weight)
   const load=async(name,weight)=>{
-    const response=await payload(name)
+    const response=await downloads[name]
     const raw=await response.arrayBuffer()
     const bytes=files[name]=rearrange(new Uint8Array(raw),true).buffer
     tick(weight*.73)
@@ -22,7 +31,7 @@ export async function download(progress,art,color){
   }
   const [body,outfit,hair,config,textures]=await Promise.all([
     load('body',.147),load('clothes',.257),load('hair',.139),
-    payload('rig').then(r=>r.json()).then(r=>{tick(.066);return r}),
+    downloads.rig.then(r=>r.json()).then(r=>{tick(.066);return r}),
     art.then(a=>{tick(.049);return a}),color.then(()=>tick(.077))
   ])
   return {body,outfit,hair,...config,textures,files}
