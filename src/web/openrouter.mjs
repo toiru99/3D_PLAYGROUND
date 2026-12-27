@@ -110,7 +110,7 @@ export function discover(data){
     const {id,architecture:a,supported_parameters:params,name}=item
     if(typeof id!=='string'||id.length>145||!a?.input_modalities?.includes('image'))continue
     if(/^typesafe\/jev-\d+(?:\.\d+)+$/.test(id)&&a.output_modalities?.includes('decisions'))decisions.push(id)
-    if(id.includes(':batch')||item.endpoints&&!item.endpoints.includes('/api/v1/chat/completions'))continue
+    if(id.startsWith('typesafe/jev-')||id.includes(':batch')||item.endpoints&&!item.endpoints.includes('/api/v1/chat/completions'))continue
     if(!a.output_modalities?.includes('text')||!params?.includes('structured_outputs')||
        !params.includes('response_format')||Number(item.context_length)<16000)continue
     const label=String(name||id).slice(0,140)

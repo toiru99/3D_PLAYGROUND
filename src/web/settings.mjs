@@ -71,13 +71,12 @@ export function connections({$,message,closeMenus,showMoves,stop}){
   }
   function leave(logout=false){
     waiting?.abort();waiting=null
-    if(current){
-      stop()
-      current.disconnect(logout)
-      current=null
-    }
+    const c=current
+    current=null
+    if(c)stop()
     secret.value=''
     render()
+    return c?.disconnect(logout)
   }
   async function connect(typedKey){
     if(waiting||current)return
@@ -104,6 +103,7 @@ export function connections({$,message,closeMenus,showMoves,stop}){
       if(['cli','connector','origin','isolation'].includes(e.code))$('guide').open=true
       note(errors[e.code]??errors.network)
     }finally{
+      typedKey=null
       if(ctl===waiting){waiting=null;render()}
     }
   }
@@ -114,7 +114,23 @@ export function connections({$,message,closeMenus,showMoves,stop}){
   }
   $('settings').onclick=$('setup').onclick=open
   $('offline').onclick=()=>{dialog.close();showMoves()}
-  $('disconnect').onclick=()=>{leave(true);note(via==='openrouter'?'탭에서 키를 지웠어요. 발급된 키는 OpenRouter에서 관리할 수 있어요.':'이 방과의 연결을 해제했어요.')}
+  $('disconnect').onclick=async()=>{
+    if(!current)return
+    const service=current.provider
+    const result=leave(true)
+    if(service==='openrouter'){
+      note('탭에서 키를 지웠어요. 발급된 키는 OpenRouter에서 관리할 수 있어요.')
+      return
+    }
+    const ctl=waiting=new AbortController()
+    note('로그아웃을 확인하고 있어요.');render()
+    const ok=await result
+    if(waiting===ctl){
+      waiting=null
+      note(ok?'모카 연결기에서 로그아웃했어요.':'연결이 끊겼지만 로그아웃을 확인하지 못했어요. 다시 연결한 뒤 로그아웃해 주세요.')
+      render()
+    }else if(!ok)message('로그아웃을 확인하지 못했어요. 연결기 창을 확인해 주세요.')
+  }
   $('login').onclick=$('authorize').onclick=()=>connect()
   $('keyForm').onsubmit=e=>{
     e.preventDefault()

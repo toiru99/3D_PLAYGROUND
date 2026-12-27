@@ -30,11 +30,11 @@ a,button{display:block;width:100%;font:inherit;border:0;border-radius:17px;paddi
 `
 // A distinct loopback document. Only model names and validated decisions
 // ever cross its MessagePort. Login URLs and the local session stay here.
-export function localClient(trusted){
+export function localClient(trusted,idleLimit){
   const $=id=>document.getElementById(id)
   const allowed=new Set(trusted)
   const opener=window.opener
-  let port,key,closed=false,paired=false,timer,statusTimer
+  let port,key,closed=false,paired=false,timer,statusTimer,expiry
   const messages={
     cli:'Codex CLI를 설치하거나 최신 버전으로 업데이트한 뒤 연결기를 다시 켜 주세요.',
     isolation:'이 버전은 격리된 대화를 지원하지 않아요. Codex CLI를 업데이트해 주세요.',
@@ -54,23 +54,38 @@ export function localClient(trusted){
   async function leave(logout=false){
     if(closed)return
     closed=true
-    clearInterval(timer);clearTimeout(statusTimer)
+    clearInterval(timer);clearTimeout(statusTimer);clearTimeout(expiry)
+    $('login').hidden=true;$('login').removeAttribute('href')
+    $('back').hidden=true;$('stop').textContent='창 닫기'
+    let signedOut=false
+    if(logout)$('status').textContent='모카 전용 계정에서 로그아웃하고 있어요.'
     if(key){
-      try{await api(logout?'logout':'release',{},true)}catch{
-        if(logout)$('status').textContent='로그아웃 응답을 확인하지 못했어요.'
-      }
+      try{
+        const result=await api(logout?'logout':'release',{},true)
+        signedOut=logout&&result.ok===true
+      }catch{}
     }
     key=null
-    port?.postMessage({type:'closed'})
+    port?.postMessage({type:'closed',signedOut})
     port?.close()
+    if(logout&&!signedOut){
+      $('title').textContent='연결을 종료했어요'
+      $('status').textContent='로그아웃을 확인할 수 없어요. 모카 전용 프로필에 로그인이 남아 있을 수 있어요. 다시 연결한 뒤 로그아웃해 주세요.'
+      return false
+    }
+    return true
   }
   async function close(){await leave();window.close()}
   $('stop').onclick=close
   window.addEventListener('pagehide',()=>leave())
+  const lease=()=>{
+    clearTimeout(expiry)
+    expiry=setTimeout(()=>{if(!closed)fail(Error('pair'))},idleLimit)
+  }
   const note=async r=>{
     if(closed)return
     if(r.state==='ready'&&r.models?.length){
-      paired=true
+      paired=true;lease()
       $('title').textContent='ChatGPT에 연결했어요'
       $('login').hidden=true;$('login').removeAttribute('href')
       $('status').textContent='이 창은 연결이 유지되는 동안 열어 두세요. 창을 닫으면 이 방의 요청이 중지돼요.'
@@ -88,6 +103,8 @@ export function localClient(trusted){
     statusTimer=setTimeout(async()=>{try{await note(await api('status'))}catch(e){fail(e)}},1250)
   }
   const fail=e=>{
+    if(closed)return
+    $('title').textContent='방과 연결되지 않았어요'
     $('login').hidden=true
     $('status').textContent=messages[e.message]??'연결기를 다시 켜고 방에서 연결해 주세요.'
     port?.postMessage({type:'error',code:messages[e.message]?e.message:'connector'})
@@ -95,15 +112,17 @@ export function localClient(trusted){
   }
   async function request({data}){
     if(closed||!data)return
-    if(data.type==='close'){await leave(data.logout===true);window.close();return}
+    if(data.type==='close'){if(await leave(data.logout===true))window.close();return}
     if(!paired||!Number.isSafeInteger(data.id))return
     if(data.type==='cancel'){await api('cancel',{id:data.id}).catch(()=>{});return}
     if(data.type!=='step')return
+    lease()
     const {id,snapshot,vision,model}=data
     try{
       const r=await api('next',{id,snapshot,vision,model})
-      port.postMessage({type:'result',id,decision:r.decision})
+      if(!closed)port.postMessage({type:'result',id,decision:r.decision})
     }catch(e){
+      if(closed)return
       port.postMessage({type:'failed',id,code:e.message})
       if(e.message==='pair')fail(e)
     }

@@ -48,7 +48,7 @@ test('vision discovery rejects text-only and batch variants, selects the highest
     model('typesafe/jev-router'),model('typesafe/jev-1.9','decisions'),model('typesafe/jev-1.16','decisions')])
   assert.equal(set.jev,'typesafe/jev-1.16')
   assert.ok(set.models.some(m=>m.id==='demo/good'))
-  assert.ok(!set.models.some(m=>['demo/bad:batch','demo/none','demo/text'].includes(m.id)))
+  assert.ok(!set.models.some(m=>['demo/bad:batch','demo/none','demo/text','typesafe/jev-router'].includes(m.id)))
   assert.equal(discover([]).jev,null)
 })
 test('no observation may introduce remote image URLs, arbitrary code, commands, or hidden targets',()=>{

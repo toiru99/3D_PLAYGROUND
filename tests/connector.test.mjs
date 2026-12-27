@@ -110,3 +110,61 @@ test('subscription login accepts only the official PKCE destination and cancels 
     assert.equal(ops.at(-1),'account/login/cancel')
   }
 })
+
+async function harness(t,client){
+  const allow='https://toiru99.github.io'
+  let now=0
+  const server=sessionServer({origins:siteOrigins(),catalog,connect:async()=>client,now:()=>now})
+  server.listen(0,'127.0.0.1');await once(server,'listening')
+  t.after(()=>server.close())
+  const url='http://127.0.0.1:'+server.address().port
+  let key=''
+  async function post(path,body={}){
+    return fetch(url+'/'+path,{method:'POST',headers:{Origin:url,'Content-Type':'application/json','X-Moka-Local':'1','X-Moka-Session':key},body:JSON.stringify(body)})
+  }
+  const result=await (await post('allow',{origin:allow})).json()
+  key=result.key
+  assert.ok(key)
+  return {advance:ms=>{now+=ms},post}
+}
+test('login polling cannot extend an abandoned approval and a fresh login starts the full session',async t=>{
+  let state='pending',released=false
+  const client={start:async()=>({state}),status:async()=>({state}),close:async()=>{released=true}}
+  const {post,advance}=await harness(t,client)
+  advance(200000)
+  assert.equal((await post('status')).status,200)
+  advance(10001)
+  assert.equal((await post('status')).status,401)
+  assert.equal(released,true)
+  const fresh=await harness(t,client)
+  fresh.advance(200000)
+  state='ready'
+  assert.equal((await fresh.post('status')).status,200)
+  fresh.advance(1499999)
+  assert.equal((await fresh.post('status')).status,200)
+  fresh.advance(1)
+  assert.equal((await fresh.post('status')).status,401)
+})
+test('a missing logout receipt never looks like a successful sign-out and the paired room is revoked',async t=>{
+  let logout=false
+  const {post}=await harness(t,{start:async()=>({state:'ready'}),async close(requested){
+    logout=requested
+    throw Object.assign(Error('test sign-out failure'),{code:'auth'})
+  }})
+  const r=await post('logout')
+  assert.equal(logout,true)
+  assert.equal(r.status,400)
+  assert.deepEqual(await r.json(),{error:'auth'})
+  assert.equal((await post('status')).status,401)
+})
+test('a valid model request renews only its own activity window',async t=>{
+  const {client}=host()
+  const {post,advance}=await harness(t,client)
+  const {snapshot,vision}=context()
+  advance(1499000)
+  assert.equal((await post('next',{id:1,model:'vision',snapshot,vision})).status,200)
+  advance(1499000)
+  assert.equal((await post('next',{})).status,400)
+  advance(1000)
+  assert.equal((await post('next',{id:2,model:'vision',snapshot,vision})).status,401)
+})

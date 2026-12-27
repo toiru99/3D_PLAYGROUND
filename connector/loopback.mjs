@@ -32,7 +32,8 @@ async function bodyOf(req){
   }catch{}
   throw problem('request')
 }
-export function sessionServer({origins,connect=connectCodex,catalog}){
+const idleLimit=25*60*1000,loginLimit=210000
+export function sessionServer({origins,connect=connectCodex,catalog,now=Date.now}){
   let current=null
   const release=async(s,logout=false)=>{
     if(!s||current!==s)return
@@ -40,8 +41,9 @@ export function sessionServer({origins,connect=connectCodex,catalog}){
     s.job?.abort()
     await s.client?.close(logout)
   }
+  const expired=s=>s&&(s.client?.closed||now()-s.last>=(s.waiting?loginLimit:idleLimit))
   const tick=setInterval(()=>{
-    if(current&&Date.now()-current.last>1000*(current.waiting?210:1500))release(current).catch(()=>{})
+    if(expired(current))release(current).catch(()=>{})
   },20000)
   tick.unref()
   const server=createServer({maxHeaderSize:8192,requestTimeout:20000,headersTimeout:8000},async(req,res)=>{
@@ -61,7 +63,7 @@ export function sessionServer({origins,connect=connectCodex,catalog}){
     if(req.headers.host!==expected||req.headers['sec-fetch-dest']==='iframe')return deny()
     if(req.method==='GET'){
       if(req.url==='/pair'||req.url==='/')return send(200,pairPage,'text/html')
-      if(req.url==='/local.js')return send(200,'('+localClient.toString()+')('+JSON.stringify([...origins])+')','text/javascript')
+      if(req.url==='/local.js')return send(200,'('+localClient.toString()+')('+JSON.stringify([...origins])+','+idleLimit+')','text/javascript')
       if(req.url==='/pair.css')return send(200,styles,'text/css')
       if(req.url==='/favicon.ico')return send(204,'','image/x-icon')
       return send(404,{error:'request'})
@@ -70,29 +72,32 @@ export function sessionServer({origins,connect=connectCodex,catalog}){
        req.headers['content-type']!=='application/json'||(req.headers['sec-fetch-site']&&req.headers['sec-fetch-site']!=='same-origin'))return deny()
     try{
       const body=await bodyOf(req)
+      if(expired(current))await release(current).catch(()=>{})
       if(req.url==='/allow'){
         if(!origins.has(body.origin))return deny()
         if(current)throw problem('busy')
-        const s=current={key:sessionKey(),last:Date.now(),waiting:true}
+        const s=current={key:sessionKey(),last:now(),waiting:true}
         try{
           s.client=await connect()
           if(current!==s||res.destroyed){await s.client.close();throw problem('canceled')}
           const info=await s.client.start()
           if(current!==s||res.destroyed)throw problem('canceled')
           s.waiting=info.state!=='ready'
+          s.last=now()
           send(200,{key:s.key,...info})
           return
         }catch(e){await release(s);throw e}
       }
       const s=current
       if(!s||!matches(s.key,req.headers['x-moka-session']))throw problem('pair')
-      s.last=Date.now()
       if(req.url==='/release'||req.url==='/logout'){
         await release(s,req.url==='/logout')
         return send(200,{ok:true})
       }
       if(req.url==='/status'){
         const info=await s.client.status()
+        if(current!==s)throw problem('pair')
+        if(s.waiting&&info.state==='ready')s.last=now()
         s.waiting=info.state!=='ready'
         return send(200,info)
       }
@@ -104,6 +109,7 @@ export function sessionServer({origins,connect=connectCodex,catalog}){
       if(s.job)throw problem('busy')
       if(s.waiting||!Number.isSafeInteger(body.id)||body.id<1||typeof body.model!=='string'||
         !body.snapshot||!body.vision||JSON.stringify(body.snapshot).length>83000)throw problem('request')
+      s.last=now()
       const job=s.job=new AbortController()
       s.id=body.id
       res.on('close',()=>{if(!res.writableEnded)job.abort()})

@@ -18,8 +18,18 @@ export function chatGPT(signal,onDisconnect){
       signal.removeEventListener('abort',abort)
       window.removeEventListener('message',pair)
       if(active)active.fail(problem('canceled'))
+      if(port&&ready&&logout){
+        // Revoking a local pairing and signing out of the OS credential
+        // store are separate results. Wait for the latter to be confirmed.
+        return new Promise(done=>{
+          const finish=ok=>{clearTimeout(timer);port.close();done(ok)}
+          const timer=setTimeout(()=>finish(false),10500)
+          port.onmessage=({data})=>{if(data?.type==='closed')finish(data.signedOut===true)}
+          try{port.postMessage({type:'close',logout:true})}catch{finish(false)}
+        })
+      }
       if(port){
-        port.postMessage({type:'close',logout});port.close()
+        port.postMessage({type:'close',logout:false});port.close()
       }else{try{popup.close()}catch{}}
       if(!ready)reject(problem(code))
       else if(code!=='canceled')onDisconnect()
@@ -63,7 +73,7 @@ export function chatGPT(signal,onDisconnect){
         const connection={
           provider:'chatgpt',model:models[0].id,models,
           decide(ctx){return send(ctx,connection.model)},
-          disconnect(logout=false){end('canceled',logout)}
+          disconnect(logout=false){return end('canceled',logout)}
         }
         resolve(connection)
       }
