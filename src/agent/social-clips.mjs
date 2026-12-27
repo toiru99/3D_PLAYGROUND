@@ -8,8 +8,15 @@ const library=new WeakMap()
 function bank(a){
   if(library.has(a))return library.get(a)
   const entries={}
-  for(const name of ['applause_ready','please','cheer','armsup','behindhead','invite','drawing','fist','spread','flat','wave']){
-    const pose=['applause_ready','invite'].includes(name)?makeSign(a.j,name,true):a.poses[name]
+  for(const name of ['applause_ready','applause_touch','cheer','armsup','behindhead','present_ready','drawing','fist','spread','flat','wave']){
+    const clap=name.startsWith('applause_')
+    const pose=clap||name==='present_ready'?makeSign(a.j,name,true):a.poses[name]
+    if(clap){
+      // The palms cross at a slight angle. One hand is vertical while
+      // the other approaches from below, leaving room for both cuffs.
+      const mate=makeSign(a.j,name+'_mate',true)
+      for(const [id,q] of Object.entries(mate.bones))if(id.startsWith('left'))pose.bones[id]=q
+    }
     entries[name]=follow(pose.bones,a.j.rig.arm)
   }
   library.set(a,entries);return entries
@@ -59,7 +66,7 @@ export function performTrack(a,p,step){
       const q=a.clips['wave_'+side],progress=s>0?v.b:v.a
       arm(side,v[side],name=>sampleWave(q,progress,name))
     }else if(k==='clap'){
-      arm(side,v.weight,'applause_ready','please',v.close)
+      arm(side,v.weight,'applause_ready','applause_touch',v.close)
     }else if(k==='stretch'){
       const w=v[side]
       arm(side,w,name=>{
@@ -76,7 +83,7 @@ export function performTrack(a,p,step){
     }else if(k==='beckon'){
       if(side!==(clipRegion==='leftArm'?'left':'right'))continue
       arm(side,v.weight,name=>{
-        const q=b.invite[name]??I
+        const q=b.present_ready[name]??I
         if(!/Index|Middle|Little|Thumb|Ring/.test(name))return q
         const w=/Thumb/.test(name)?.25:/Index/.test(name)?1:/Middle/.test(name)?.95:.89
         return slerp(q,b.fist[name]??I,v.curl*w)
@@ -85,7 +92,7 @@ export function performTrack(a,p,step){
       change(side+'LowerArm',0,-11*v.weight)
       change(side+'Hand',0,-8*v.curl*v.weight)
     }else if(k==='shrug'){
-      arm(side,v.weight,'invite')
+      arm(side,v.weight,'present_ready')
       change(side+'UpperArm',2,22*s*v.weight)
       change(side+'LowerArm',0,-12*v.weight-4*v.lift)
       change(side+'Shoulder',2,4*s*v.lift)

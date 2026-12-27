@@ -5869,13 +5869,13 @@
   "hush": {
     "label": "입가에 검지 대고 쉿",
     "kind": "pose",
-    "duration": 0.84,
+    "duration": 0.77,
     "finalPose": "hush",
     "changedCm": {
       "rightPalm": [
-        20,
-        54,
-        14
+        22,
+        52,
+        13
       ],
       "rightElbow": [
         -3,
@@ -5884,19 +5884,19 @@
       ],
       "rightIndex": [
         22,
-        71,
-        11
+        70,
+        9
       ],
       "rightThumb": [
         24,
         60,
-        9
+        8
       ]
     },
     "rangeYcm": {
       "rightPalm": [
         81,
-        135
+        133
       ],
       "rightElbow": [
         104,
@@ -5920,15 +5920,15 @@
     "yaw": 0,
     "palmHeightsCm": [
       81,
-      135
+      133
     ],
     "bendDeg": {
       "leftKnee": 5,
       "leftElbow": 10,
       "rightKnee": 5,
-      "rightElbow": 131
+      "rightElbow": 127
     },
-    "samples": 9
+    "samples": 8
   },
   "one": {
     "label": "검지로 하나 표시",
@@ -6137,13 +6137,13 @@
   "invite": {
     "label": "손바닥 위로 손 내밀기",
     "kind": "pose",
-    "duration": 0.64,
+    "duration": 0.62,
     "finalPose": "invite",
     "changedCm": {
       "rightPalm": [
-        13,
-        28,
-        32
+        4,
+        32,
+        31
       ],
       "rightElbow": [
         0,
@@ -6151,20 +6151,20 @@
         12
       ],
       "rightIndex": [
-        10,
-        40,
-        39
+        -5,
+        39,
+        35
       ],
       "rightThumb": [
-        6,
-        37,
-        32
+        -4,
+        41,
+        28
       ]
     },
     "rangeYcm": {
       "rightPalm": [
         81,
-        109
+        113
       ],
       "rightElbow": [
         104,
@@ -6188,13 +6188,13 @@
     "yaw": 0,
     "palmHeightsCm": [
       81,
-      109
+      113
     ],
     "bendDeg": {
       "leftKnee": 5,
       "leftElbow": 10,
       "rightKnee": 5,
-      "rightElbow": 66
+      "rightElbow": 75
     },
     "samples": 7
   },
@@ -6399,7 +6399,7 @@
     "rangeYcm": {
       "leftPalm": [
         81,
-        123
+        126
       ],
       "rightPalm": [
         81,
@@ -6407,19 +6407,12 @@
       ],
       "leftElbow": [
         104,
-        109
+        113
       ],
       "rightElbow": [
         104,
-        109
+        116
       ]
-    },
-    "ranges": {
-      "fingertipGapMm": [
-        13,
-        422
-      ],
-      "handClosures": 3
     },
     "solePeakCm": [
       0,

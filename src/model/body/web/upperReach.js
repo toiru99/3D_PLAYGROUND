@@ -7,6 +7,21 @@ const lerp=(a,b,t)=>a.map((v,i)=>v+t*(b[i]-v))
 const norm=a=>Math.sqrt(dot(a,a))
 const smooth=x=>{const t=Math.max(0,Math.min(1,x));return t*t*(3-2*t)}
 const skull=['head',0,1.492,.019,.127]
+// Front envelope through the centre of the chin, lips and nose on the
+// neutral mesh, sampled every 5 mm, with a 1–2 mm clearance. Use the
+// head's own frame. Blend back to the broad cheek guard off-centre.
+export const chinProfile=[105,108,110,111,113,116,118,120,124,125,126,130,134,136,136,136,136,136]
+function chinGuard(v,r,rig,w){
+  const d=add(rig.at.head.pos,rotate(undo(w.head.q),sub(v,w.head.p)))
+  const f=(d[1]-1.375)*200
+  if(f<=0||f>=chinProfile.length-1||d[2]<=.08||Math.abs(d[0])>=.053)return
+  const weight=smooth(f/3)*smooth((chinProfile.length-1-f)/3)*smooth((.053-Math.abs(d[0]))/.026)*smooth((d[2]-.08)/.025)
+  const i=Math.floor(f),diff=chinProfile[i+1]-chinProfile[i]
+  const front=.001*(chinProfile[i]+(f-i)*diff)
+  const slope=(chinProfile[Math.min(i+1,chinProfile.length-1)]-chinProfile[Math.max(0,i-1)])*.1
+  const norm=Math.hypot(1,slope)
+  return {weight,depth:(front-d[2])/norm+r,normal:rotate(w.head.q,[0,-slope/norm,1/norm])}
+}
 const locks={}
 const obstacles=[
   ['head',0,1.539,.016,.134],skull,
@@ -61,7 +76,7 @@ export function shoulderRoom(rig,pose,turn){
 export function upperReach(rig,turn,w) {
   const barriers=obstacles.map(([bone,x,y,z,r,distal])=>{
     const b=w[bone]
-    return [add(b.p,rotate(b.q,sub([x,y,z],rig.at[bone].pos))),r,bone==='head'||bone==='neck',distal]
+    return [add(b.p,rotate(b.q,sub([x,y,z],rig.at[bone].pos))),r,bone==='head'||bone==='neck',distal,bone==='head'&&x===0]
   })
   const center=barriers[obstacles.indexOf(skull)][0]
   let result=null
@@ -99,7 +114,8 @@ export function upperReach(rig,turn,w) {
       let rx=0,ry=0,rz=0,re=0,total=0
       for(const [p,r,lower,chest] of points) {
         const v=lower?add(e,rotate(distal,sub(p,elbow))):add(shoulder,rotate(q,sub(p,shoulder)))
-        for(const [o,R,head,distalOnly] of barriers) {
+        let chin
+        for(const [o,R,head,distalOnly,centerHead] of barriers) {
           if(distalOnly&&!lower)continue
           if(!head&&!chest)continue
           const x=v[0]-o[0],y=v[1]-o[1],z=v[2]-o[2],d2=x*x+y*y+z*z
@@ -108,9 +124,16 @@ export function upperReach(rig,turn,w) {
           // A padded sleeve can yield before it transmits a force to the
           // humerus. Measure from the original surface, never per iteration.
           const pad=!head&&r>.029?0.014*Math.tanh(0.58*Math.max(0,R+r-norm(sub(p,o)))/0.014):0
-          const deep=R+r-d-pad
+          let deep=R+r-d-pad,n=[x/d,y/d,z/d]
+          if(centerHead&&r<.02){
+            if(chin===undefined)chin=chinGuard(v,r,rig,w)??null
+            if(chin&&chin.depth<deep){
+              deep+=(chin.depth-deep)*chin.weight
+              if(deep<=0)continue
+              n=unit(lerp(n,chin.normal,chin.weight))
+            }
+          }
           if(deep<=0)continue
-          let n=[x/d,y/d,z/d]
           // The small hair volumes overlap the skull. Near a volume centre
           // its radial normal flips: adjacent fingers can request opposite
           // elbow turns. Follow the enclosing head normal for a deep contact,
